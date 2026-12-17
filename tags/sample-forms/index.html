@@ -1,0 +1,467 @@
+<!DOCTYPE html><html lang="en-gb"><head><meta charset="utf-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Tag: Sample Forms - Fillvisa Library</title><meta name="robots" content="noindex, follow"><meta name="generator" content="Publii Open-Source CMS for Static Site"><link rel="alternate" type="application/atom+xml" href="https://fillvisa.com/library/feed.xml" title="Fillvisa Library - RSS"><link rel="alternate" type="application/json" href="https://fillvisa.com/library/feed.json" title="Fillvisa Library - JSON"><meta property="og:title" content="Sample Forms"><meta property="og:image" content="https://fillvisa.com/library/media/website/twitter.svg"><meta property="og:image:width" content="89"><meta property="og:image:height" content="91"><meta property="og:site_name" content="Explore interactive immigration guides, sample forms, and templates."><meta property="og:description" content="Explore interactive immigration guides, sample forms, and real successful applications."><meta property="og:url" content="https://fillvisa.com/library/tags/sample-forms/"><meta property="og:type" content="website"><link rel="shortcut icon" href="https://fillvisa.com/library/media/website/twitter-2.svg" type="image/x-icon"><link rel="preload" href="https://fillvisa.com/library/assets/dynamic/fonts/robotoflex/robotoflex.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="https://fillvisa.com/library/assets/dynamic/fonts/rubik/rubik.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="https://fillvisa.com/library/assets/dynamic/fonts/rubik/rubik-italic.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="https://fillvisa.com/library/assets/css/style.css?v&#x3D;8e46eef1ad33ecf376f94e6425002b59"><script type="application/ld+json">{"@context":"http://schema.org","@type":"Organization","name":"Fillvisa Library","logo":"https://fillvisa.com/library/media/website/twitter.svg","url":"https://fillvisa.com/library/","sameAs":["https://x.com/fillvisa"]}</script><noscript><style>img[loading] {
+                    opacity: 1;
+                }</style></noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&amp;display=swap"><script>(() => {
+ function init(){
+ const hero=document.querySelector('.hero__content .wrapper'),logo=document.querySelector('.top .logo');
+ if(!hero||!logo||document.querySelector('.ix-nav,.ix-crumb'))return;
+ const root=logo.href, tags={'automation':'Automation','form-autopsy':'Form Autopsy','law-ux':'Law + UX','making-fillvisa':'Making Fillvisa'};
+ const known={"100000-fake-degrees":"law-ux","how-fillvisa-works":"making-fillvisa","all-fillvisa-forms-are-now-free-and-open-source":"making-fillvisa","why-the-ds-160-website-keeps-glitching":"form-autopsy","why-fillvisa-is-free-forever":"making-fillvisa","the-forgotten-web-tool-that-can-finally-fix-government-forms":"automation","the-world-cup-fast-pass-visa-isnt-what-you-think-it-is":"law-ux","pricing-philosophy":"making-fillvisa","you-dont-need-adobe-acrobat":"automation","the-docketwise-breach-should-alarm-every-immigration-professional":"law-ux","germany-and-france-just-made-life-easier-for-indian-travelers-heres-what-it-actually-means":"law-ux","using-bookmarklets-to-autofill-government-form":"law-ux","how-to-fill-pdf-forms-in-the-browser-using-pdf-lib":"making-fillvisa"};
+ const slug=url=>new URL(url,location.href).pathname.split('/').filter(Boolean).pop();
+ const bar=document.createElement('nav');
+ function link(key,label){
+ const a=document.createElement('a');a.href=key?new URL('tags/'+key+'/',root).href:root;
+ a.textContent=label;bar.append(a);return a;
+ }
+ if(document.body.matches('.post-template')){
+ bar.className='ix-crumb';bar.setAttribute('aria-label','Breadcrumb');link('','Blog');
+ const key=known[slug(location.href)];
+ if(key){bar.append(' / ');link(key,tags[key])}
+ hero.prepend(bar);return;
+ }
+ if(!document.body.matches('.home-template,.tag-template,.author-template'))return;
+ const grid=document.querySelector('div.wrapper.feed');if(!grid)return;
+ const active=document.body.matches('.tag-template')?slug(location.href):'';
+ bar.className='ix-nav';bar.setAttribute('aria-label','Blog topics');
+ const q=document.createElement('input');q.type='search';q.placeholder='Search this page';q.setAttribute('aria-label',q.placeholder);bar.append(q);
+ for(const [key,label] of Object.entries({'':'Latest Posts',...tags})){
+ const a=link(key,label);if(key===active&&!document.body.matches('.author-template'))a.setAttribute('aria-current','page');
+ }
+ hero.append(bar);
+ const cards=[...grid.querySelectorAll(':scope > article')];
+ const colors=[['#e3e5ff','#5046c9'],['#ffebd6','#b54822'],['#d6f4ea','#08745e'],['#f9e0ee','#a12c67'],['#dceeff','#205daa']];
+ const icons=['M8 5H4v14h4M16 5h4v14h-4M8 12h8M12 8v8','M4 3h12l4 4v14H4z M8 9h5M8 13h8M8 17h6','M3 12h18M12 3a9 9 0 1 0 0 18a9 9 0 1 0 0-18M12 3q-8 9 0 18q8-9 0-18','M3 5h18v14H3z M3 5l9 8 9-8','M3 12l6 6L21 5'];
+ cards.forEach((card,i)=>{
+ const a=card.querySelector('.feed__title a');if(!a)return;
+ const key=active||known[slug(a.href)],meta=card.querySelector('.feed__meta');
+ if(meta&&tags[key])meta.prepend(tags[key]+' · ');
+ if(card.querySelector('.feed__image'))return;
+ const [bg,ink]=colors[i%5],art=document.createElement('div');
+ art.className='ix-art';art.setAttribute('aria-hidden','true');
+ art.innerHTML=`<svg viewBox="0 0 400 225" width="100%" height="100%"><rect width="400" height="225" fill="${bg}"/><g fill="none" stroke="${ink}" opacity=".24"><circle cx="30" cy="210" r="93"/><circle cx="30" cy="210" r="110"/><circle cx="380" cy="0" r="100"/></g><g transform="rotate(${i%2?8:-8} 200 112)"><rect x="142" y="60" width="124" height="124" rx="20" fill="${ink}"/><rect x="138" y="50" width="124" height="124" rx="20" fill="white" stroke="${ink}" stroke-width="2"/><path transform="translate(164 76) scale(3)" d="${icons[i%5]}" stroke="${ink}" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g></svg>`;
+ card.prepend(art);
+ });
+ const empty=document.createElement('p');empty.className='ix-empty';empty.hidden=true;empty.textContent='No matching posts on this page.';empty.setAttribute('role','status');grid.append(empty);
+ q.addEventListener('input',()=>{const term=q.value.trim().toLowerCase();grid.classList.toggle('ix-filter',!!term);cards.forEach(c=>c.hidden=!c.textContent.toLowerCase().includes(term));empty.hidden=cards.some(c=>!c.hidden)});
+ }
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
+})();</script><link rel="stylesheet" href="https://fillvisa.com/library/assets/css/catalog.css"><link rel="stylesheet" href="https://fillvisa.com/library/assets/css/form-template.css"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&amp;display=swap"><link rel="stylesheet" href="https://fillvisa.com/library/assets/css/site-navbar.css"></head><body class="tag-template"><header class="fv-site-header js-header"><nav class="fv-site-nav" aria-label="Main navigation"><a class="fv-site-brand" href="https://fillvisa.com/" aria-label="Fillvisa home"><img src="https://fillvisa.com/library/assets/svg/fillvisa-logo.svg" alt="Fillvisa" width="96" height="26"></a><ul class="fv-site-links fv-site-links--desktop"><li><a href="https://www.fillvisa.com/guides/">Guides</a></li><li><a href="https://www.fillvisa.com/templates">Templates</a></li><li><a href="https://fillvisa.com/blog/">Blog</a></li><li><a href="https://fillvisa.com/my-guides/">My Guides</a></li><li><a href="https://plus.fillvisa.com/">Plus</a></li><li><a class="fv-site-create" href="https://fillvisa.com/form/">Create</a></li></ul><button class="fv-site-toggle" type="button" aria-label="Open menu" aria-controls="fv-site-drawer" aria-expanded="false" hidden><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></nav><dialog id="fv-site-drawer" class="fv-site-drawer" aria-label="Navigation menu"><div class="fv-site-drawer-head"><a class="fv-site-brand" href="https://fillvisa.com/" aria-label="Fillvisa home"><img src="https://fillvisa.com/library/assets/svg/fillvisa-logo.svg" alt="Fillvisa" width="96" height="26"></a><button class="fv-site-close" type="button" aria-label="Close menu"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div><nav aria-label="Mobile navigation"><ul class="fv-site-links"><li><a href="https://www.fillvisa.com/guides/">Guides</a></li><li><a href="https://www.fillvisa.com/templates">Templates</a></li><li><a href="https://fillvisa.com/blog/">Blog</a></li><li><a href="https://fillvisa.com/my-guides/">My Guides</a></li><li><a href="https://plus.fillvisa.com/">Plus</a></li><li><a class="fv-site-create" href="https://fillvisa.com/form/">Create</a></li></ul></nav></dialog></header><script defer="defer" src="https://fillvisa.com/library/assets/js/site-navbar.js"></script><main class="fv-catalog" data-guide-library data-guide-grouped><header class="fv-catalog__intro wrapper"><nav class="fv-catalog__breadcrumb" aria-label="Breadcrumb"><ol><li><a href="https://fillvisa.com/library/">Guides</a></li><li aria-current="page">Sample Forms</li></ol></nav><h1>Sample Forms</h1><div class="fv-catalog__description"><p>Explore sample forms across the immigration form library.</p></div></header><div class="fv-catalog__layout wrapper"><aside class="fv-catalog__sidebar"><nav aria-label="Guide collections"><a class="fv-catalog__all" href="https://fillvisa.com/library/">All guides</a><details class="fv-sidebar-group"><summary>Forms</summary><ul><li><a href="https://fillvisa.com/library/tags/ds-160/"><span>DS-160</span><span class="fv-catalog__count">3</span></a></li><li><a href="https://fillvisa.com/library/tags/i-130/"><span>Form I-130</span><span class="fv-catalog__count">1</span></a></li><li><a href="https://fillvisa.com/library/tags/i-130a/"><span>Form I-130A</span><span class="fv-catalog__count">1</span></a></li><li><a href="https://fillvisa.com/library/tags/i-485/"><span>Form I-485</span><span class="fv-catalog__count">1</span></a></li><li><a href="https://fillvisa.com/library/tags/i-864/"><span>Form I-864</span><span class="fv-catalog__count">4</span></a></li><li><a href="https://fillvisa.com/library/tags/i-765/"><span>Form I-765</span><span class="fv-catalog__count">1</span></a></li><li><a href="https://fillvisa.com/library/tags/i-131/"><span>Form I-131</span><span class="fv-catalog__count">0</span></a></li><li><a href="https://fillvisa.com/library/tags/i-539/"><span>Form I-539</span><span class="fv-catalog__count">0</span></a></li><li><a href="https://fillvisa.com/library/tags/i-129/"><span>Form I-129</span><span class="fv-catalog__count">0</span></a></li><li><a href="https://fillvisa.com/library/tags/i-751/"><span>Form I-751</span><span class="fv-catalog__count">0</span></a></li><li><a href="https://fillvisa.com/library/tags/i-912/"><span>Form I-912</span><span class="fv-catalog__count">0</span></a></li><li><a href="https://fillvisa.com/library/tags/ar-11/"><span>Form AR-11</span><span class="fv-catalog__count">0</span></a></li></ul></details><details class="fv-sidebar-group"><summary>Resource types</summary><ul><li><a href="https://fillvisa.com/library/tags/sample-forms/" aria-current="page"><span>Sample Forms</span><span class="fv-catalog__count">7</span></a></li><li><a href="https://fillvisa.com/library/tags/successful-applications/"><span>Successful Applications</span><span class="fv-catalog__count">0</span></a></li><li><a href="https://fillvisa.com/library/tags/step-by-step-guides/"><span>Step-by-Step Guides</span><span class="fv-catalog__count">1</span></a></li><li><a href="https://fillvisa.com/library/tags/client-intake/"><span>Client Intake Templates</span><span class="fv-catalog__count">0</span></a></li><li><a href="https://fillvisa.com/library/tags/field-explanations/"><span>Field Explanations</span><span class="fv-catalog__count">1</span></a></li><li><a href="https://fillvisa.com/library/tags/common-mistakes/"><span>Common Mistakes</span><span class="fv-catalog__count">1</span></a></li><li><a href="https://fillvisa.com/library/tags/faqs/"><span>FAQs</span><span class="fv-catalog__count">1</span></a></li></ul></details><details class="fv-sidebar-group"><summary>Immigration purposes</summary><ul><li><a href="https://fillvisa.com/library/tags/family-immigration/"><span>Family Immigration</span><span class="fv-catalog__count">1</span></a></li><li><a href="https://fillvisa.com/library/tags/marriage-based-green-card/"><span>Marriage-Based Green Card</span><span class="fv-catalog__count">4</span></a></li><li><a href="https://fillvisa.com/library/tags/employment-based-green-card/"><span>Employment-Based Green Card</span><span class="fv-catalog__count">0</span></a></li><li><a href="https://fillvisa.com/library/tags/adjustment-of-status/"><span>Adjustment of Status</span><span class="fv-catalog__count">1</span></a></li><li><a href="https://fillvisa.com/library/tags/visitor-visas/"><span>Visitor Visas</span><span class="fv-catalog__count">1</span></a></li><li><a href="https://fillvisa.com/library/tags/student-visas/"><span>Student Visas</span><span class="fv-catalog__count">1</span></a></li><li><a href="https://fillvisa.com/library/tags/work-visas/"><span>Work Visas</span><span class="fv-catalog__count">0</span></a></li><li><a href="https://fillvisa.com/library/tags/dependent-visas/"><span>Dependent Visas</span><span class="fv-catalog__count">0</span></a></li><li><a href="https://fillvisa.com/library/tags/work-authorization/"><span>Work Authorization</span><span class="fv-catalog__count">1</span></a></li><li><a href="https://fillvisa.com/library/tags/travel-documents/"><span>Travel Documents</span><span class="fv-catalog__count">0</span></a></li><li><a href="https://fillvisa.com/library/tags/removal-of-conditions/"><span>Removal of Conditions</span><span class="fv-catalog__count">0</span></a></li><li><a href="https://fillvisa.com/library/tags/financial-sponsorship/"><span>Financial Sponsorship</span><span class="fv-catalog__count">4</span></a></li><li><a href="https://fillvisa.com/library/tags/change-of-address/"><span>Change of Address</span><span class="fv-catalog__count">0</span></a></li><li><a href="https://fillvisa.com/library/tags/fee-waivers/"><span>Fee Waivers</span><span class="fv-catalog__count">0</span></a></li><li><a href="https://fillvisa.com/library/tags/extension-of-stay/"><span>Extension of Stay</span><span class="fv-catalog__count">0</span></a></li><li><a href="https://fillvisa.com/library/tags/fake-visa/"><span>Fake Visa</span><span class="fv-catalog__count">1</span></a></li></ul></details><details class="fv-sidebar-group"><summary>Languages</summary><ul><li><a href="https://fillvisa.com/library/tags/english/"><span>English</span><span class="fv-catalog__count">1</span></a></li><li><a href="https://fillvisa.com/library/tags/espanol/"><span>Español</span><span class="fv-catalog__count">0</span></a></li></ul></details><div class="fv-sidebar-selects"><label><span>Forms</span><select data-sidebar-nav><option value="https://fillvisa.com/library/">All forms</option><option value="https://fillvisa.com/library/tags/ds-160/">DS-160 (3)</option><option value="https://fillvisa.com/library/tags/i-130/">Form I-130 (1)</option><option value="https://fillvisa.com/library/tags/i-130a/">Form I-130A (1)</option><option value="https://fillvisa.com/library/tags/i-485/">Form I-485 (1)</option><option value="https://fillvisa.com/library/tags/i-864/">Form I-864 (4)</option><option value="https://fillvisa.com/library/tags/i-765/">Form I-765 (1)</option><option value="https://fillvisa.com/library/tags/i-131/">Form I-131 (0)</option><option value="https://fillvisa.com/library/tags/i-539/">Form I-539 (0)</option><option value="https://fillvisa.com/library/tags/i-129/">Form I-129 (0)</option><option value="https://fillvisa.com/library/tags/i-751/">Form I-751 (0)</option><option value="https://fillvisa.com/library/tags/i-912/">Form I-912 (0)</option><option value="https://fillvisa.com/library/tags/ar-11/">Form AR-11 (0)</option></select></label> <label><span>Resource types</span><select data-sidebar-nav><option value="https://fillvisa.com/library/">All resource types</option><option value="https://fillvisa.com/library/tags/sample-forms/" selected="selected">Sample Forms (7)</option><option value="https://fillvisa.com/library/tags/successful-applications/">Successful Applications (0)</option><option value="https://fillvisa.com/library/tags/step-by-step-guides/">Step-by-Step Guides (1)</option><option value="https://fillvisa.com/library/tags/client-intake/">Client Intake Templates (0)</option><option value="https://fillvisa.com/library/tags/field-explanations/">Field Explanations (1)</option><option value="https://fillvisa.com/library/tags/common-mistakes/">Common Mistakes (1)</option><option value="https://fillvisa.com/library/tags/faqs/">FAQs (1)</option></select></label> <label><span>Immigration purposes</span><select data-sidebar-nav><option value="https://fillvisa.com/library/">All purposes</option><option value="https://fillvisa.com/library/tags/family-immigration/">Family Immigration (1)</option><option value="https://fillvisa.com/library/tags/marriage-based-green-card/">Marriage-Based Green Card (4)</option><option value="https://fillvisa.com/library/tags/employment-based-green-card/">Employment-Based Green Card (0)</option><option value="https://fillvisa.com/library/tags/adjustment-of-status/">Adjustment of Status (1)</option><option value="https://fillvisa.com/library/tags/visitor-visas/">Visitor Visas (1)</option><option value="https://fillvisa.com/library/tags/student-visas/">Student Visas (1)</option><option value="https://fillvisa.com/library/tags/work-visas/">Work Visas (0)</option><option value="https://fillvisa.com/library/tags/dependent-visas/">Dependent Visas (0)</option><option value="https://fillvisa.com/library/tags/work-authorization/">Work Authorization (1)</option><option value="https://fillvisa.com/library/tags/travel-documents/">Travel Documents (0)</option><option value="https://fillvisa.com/library/tags/removal-of-conditions/">Removal of Conditions (0)</option><option value="https://fillvisa.com/library/tags/financial-sponsorship/">Financial Sponsorship (4)</option><option value="https://fillvisa.com/library/tags/change-of-address/">Change of Address (0)</option><option value="https://fillvisa.com/library/tags/fee-waivers/">Fee Waivers (0)</option><option value="https://fillvisa.com/library/tags/extension-of-stay/">Extension of Stay (0)</option><option value="https://fillvisa.com/library/tags/fake-visa/">Fake Visa (1)</option></select></label> <label><span>Languages</span><select data-sidebar-nav><option value="https://fillvisa.com/library/">All languages</option><option value="https://fillvisa.com/library/tags/english/">English (1)</option><option value="https://fillvisa.com/library/tags/espanol/">Español (0)</option></select></label></div></nav></aside><div class="fv-catalog__results"><div class="fv-guide-controls"><div class="fv-guide-controls__search"><label for="guide-search">Search guides</label><input id="guide-search" type="search" placeholder="Search by form, visa, or situation…"></div><div><label for="guide-format">Resource type</label><select id="guide-format"><option value="">All resource types</option><option value="sample-forms" data-guide-layout="cards">Sample Forms</option><option value="successful-applications" data-guide-layout="cards">Successful Applications</option><option value="step-by-step-guides" data-guide-layout="cards">Step-by-Step Guides</option><option value="client-intake" data-guide-layout="cards">Client Intake Templates</option><option value="field-explanations" data-guide-layout="rows">Field Explanations</option><option value="common-mistakes" data-guide-layout="rows">Common Mistakes</option><option value="faqs" data-guide-layout="rows">FAQs</option></select></div><div><label for="guide-form">Immigration form</label><select id="guide-form"><option value="">All forms</option><option value="ds-160">DS-160</option><option value="i-130">Form I-130</option><option value="i-130a">Form I-130A</option><option value="i-485">Form I-485</option><option value="i-864">Form I-864</option><option value="i-765">Form I-765</option><option value="i-131">Form I-131</option><option value="i-539">Form I-539</option><option value="i-129">Form I-129</option><option value="i-751">Form I-751</option><option value="i-912">Form I-912</option><option value="ar-11">Form AR-11</option></select></div><div><label for="guide-language">Language</label><select id="guide-language"><option value="">All languages</option><option value="english">English</option><option value="espanol">Español</option></select></div><p id="guide-status" role="status" aria-live="polite"></p></div><div class="fv-catalog__grid" data-guide-grid><article class="fv-catalog__card" data-guide-card data-tags="ds-160 english fake-visa sample-forms "><div class="fv-catalog__preview" aria-hidden="true"><svg viewBox="0 0 400 225" fill="none" focusable="false"><g stroke="currentColor" opacity=".2"><circle cx="30" cy="210" r="93"/><circle cx="30" cy="210" r="110"/><circle cx="380" cy="0" r="100"/></g><g transform="rotate(-8 200 112)"><rect x="149" y="55" width="110" height="132" rx="16" fill="currentColor"/><rect x="140" y="43" width="110" height="132" rx="16" fill="white" stroke="currentColor" stroke-width="2"/><path d="M160 73h44m-44 20h70m-70 20h70m-70 20h40" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><rect x="160" y="148" width="38" height="9" rx="4.5" fill="currentColor"/></g></svg></div><p class="fv-guide-meta"><span>DS-160</span><span>English</span><span>Fake Visa</span><span>Sample Forms</span></p><h2><a href="https://fillvisa.com/library/how-to-fill-sample-ds-160-form/">How to fill sample DS-160 form</a></h2><div class="fv-catalog__excerpt"><p></p></div></article><article class="fv-catalog__card" data-guide-card data-tags="ds-160 sample-forms student-visas "><div class="fv-catalog__preview" aria-hidden="true"><svg viewBox="0 0 400 225" fill="none" focusable="false"><g stroke="currentColor" opacity=".2"><circle cx="30" cy="210" r="93"/><circle cx="30" cy="210" r="110"/><circle cx="380" cy="0" r="100"/></g><g transform="rotate(-8 200 112)"><rect x="149" y="55" width="110" height="132" rx="16" fill="currentColor"/><rect x="140" y="43" width="110" height="132" rx="16" fill="white" stroke="currentColor" stroke-width="2"/><path d="M160 73h44m-44 20h70m-70 20h70m-70 20h40" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><rect x="160" y="148" width="38" height="9" rx="4.5" fill="currentColor"/></g></svg></div><p class="fv-guide-meta"><span>DS-160</span><span>Sample Forms</span><span>Student Visas</span></p><h2><a href="https://fillvisa.com/library/sample-ds-160-for-an-f-1-student-from-india/">Sample DS-160 for an F-1 Student from India</a></h2><div class="fv-catalog__excerpt"><p></p></div></article><article class="fv-catalog__card" data-guide-card data-tags="ds-160 sample-forms visitor-visas "><div class="fv-catalog__preview" aria-hidden="true"><svg viewBox="0 0 400 225" fill="none" focusable="false"><g stroke="currentColor" opacity=".2"><circle cx="30" cy="210" r="93"/><circle cx="30" cy="210" r="110"/><circle cx="380" cy="0" r="100"/></g><g transform="rotate(-8 200 112)"><rect x="149" y="55" width="110" height="132" rx="16" fill="currentColor"/><rect x="140" y="43" width="110" height="132" rx="16" fill="white" stroke="currentColor" stroke-width="2"/><path d="M160 73h44m-44 20h70m-70 20h70m-70 20h40" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><rect x="160" y="148" width="38" height="9" rx="4.5" fill="currentColor"/></g></svg></div><p class="fv-guide-meta"><span>DS-160</span><span>Sample Forms</span><span>Visitor Visas</span></p><h2><a href="https://fillvisa.com/library/sample-ds-160-for-a-family-vacation/">Sample DS-160 for a Family Vacation</a></h2><div class="fv-catalog__excerpt"><p></p></div></article><article class="fv-catalog__card" data-guide-card data-tags="financial-sponsorship i-864 marriage-based-green-card sample-forms "><div class="fv-catalog__preview" aria-hidden="true"><svg viewBox="0 0 400 225" fill="none" focusable="false"><g stroke="currentColor" opacity=".2"><circle cx="30" cy="210" r="93"/><circle cx="30" cy="210" r="110"/><circle cx="380" cy="0" r="100"/></g><g transform="rotate(-8 200 112)"><rect x="149" y="55" width="110" height="132" rx="16" fill="currentColor"/><rect x="140" y="43" width="110" height="132" rx="16" fill="white" stroke="currentColor" stroke-width="2"/><path d="M160 73h44m-44 20h70m-70 20h70m-70 20h40" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><rect x="160" y="148" width="38" height="9" rx="4.5" fill="currentColor"/></g></svg></div><p class="fv-guide-meta"><span>Form I-864</span><span>Financial Sponsorship</span><span>Marriage-Based Green Card</span><span>Sample Forms</span></p><h2><a href="https://fillvisa.com/library/sample-form-i-864-for-a-joint-sponsor/">Sample Form I-864 for a Joint Sponsor</a></h2><div class="fv-catalog__excerpt"><p></p></div></article><article class="fv-catalog__card" data-guide-card data-tags="financial-sponsorship i-864 sample-forms "><div class="fv-catalog__preview" aria-hidden="true"><svg viewBox="0 0 400 225" fill="none" focusable="false"><g stroke="currentColor" opacity=".2"><circle cx="30" cy="210" r="93"/><circle cx="30" cy="210" r="110"/><circle cx="380" cy="0" r="100"/></g><g transform="rotate(-8 200 112)"><rect x="149" y="55" width="110" height="132" rx="16" fill="currentColor"/><rect x="140" y="43" width="110" height="132" rx="16" fill="white" stroke="currentColor" stroke-width="2"/><path d="M160 73h44m-44 20h70m-70 20h70m-70 20h40" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><rect x="160" y="148" width="38" height="9" rx="4.5" fill="currentColor"/></g></svg></div><p class="fv-guide-meta"><span>Form I-864</span><span>Financial Sponsorship</span><span>Sample Forms</span></p><h2><a href="https://fillvisa.com/library/sample-form-i-864-for-a-self-employed-sponsor/">Sample Form I-864 for a Self-Employed Sponsor</a></h2><div class="fv-catalog__excerpt"><p></p></div></article><article class="fv-catalog__card" data-guide-card data-tags="family-immigration i-130 marriage-based-green-card sample-forms "><div class="fv-catalog__preview" aria-hidden="true"><svg viewBox="0 0 400 225" fill="none" focusable="false"><g stroke="currentColor" opacity=".2"><circle cx="30" cy="210" r="93"/><circle cx="30" cy="210" r="110"/><circle cx="380" cy="0" r="100"/></g><g transform="rotate(-8 200 112)"><rect x="149" y="55" width="110" height="132" rx="16" fill="currentColor"/><rect x="140" y="43" width="110" height="132" rx="16" fill="white" stroke="currentColor" stroke-width="2"/><path d="M160 73h44m-44 20h70m-70 20h70m-70 20h40" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><rect x="160" y="148" width="38" height="9" rx="4.5" fill="currentColor"/></g></svg></div><p class="fv-guide-meta"><span>Form I-130</span><span>Family Immigration</span><span>Marriage-Based Green Card</span><span>Sample Forms</span></p><h2><a href="https://fillvisa.com/library/sample-form-i-130-for-a-spouse/">Sample Form I-130 for a Spouse</a></h2><div class="fv-catalog__excerpt"><p></p></div></article><article class="fv-catalog__card" data-guide-card data-tags="i-130a marriage-based-green-card sample-forms "><div class="fv-catalog__preview" aria-hidden="true"><svg viewBox="0 0 400 225" fill="none" focusable="false"><g stroke="currentColor" opacity=".2"><circle cx="30" cy="210" r="93"/><circle cx="30" cy="210" r="110"/><circle cx="380" cy="0" r="100"/></g><g transform="rotate(-8 200 112)"><rect x="149" y="55" width="110" height="132" rx="16" fill="currentColor"/><rect x="140" y="43" width="110" height="132" rx="16" fill="white" stroke="currentColor" stroke-width="2"/><path d="M160 73h44m-44 20h70m-70 20h70m-70 20h40" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><rect x="160" y="148" width="38" height="9" rx="4.5" fill="currentColor"/></g></svg></div><p class="fv-guide-meta"><span>Form I-130A</span><span>Marriage-Based Green Card</span><span>Sample Forms</span></p><h2><a href="https://fillvisa.com/library/sample-form-i-130a-for-a-spouse-beneficiary/">Sample Form I-130A for a Spouse Beneficiary</a></h2><div class="fv-catalog__excerpt"><p></p></div></article></div><p data-guide-empty hidden>No guides match your search. Try another form or resource type.</p></div></div></main><script defer="defer" src="https://fillvisa.com/library/assets/js/guide-library.js"></script><footer class="footer"><div class="wrapper"><div class="footer__copyright"><p>Fillvisa</p></div><div class="footer__social"><a href="https://x.com/fillvisa" aria-label="X"><svg><use xlink:href="https://fillvisa.com/library/assets/svg/svg-map.svg#twitter"/></svg></a></div><button id="backToTop" class="footer__bttop" aria-label="Back to top" title="Back to top"><svg width="20" height="20"><use xlink:href="https://fillvisa.com/library/assets/svg/svg-map.svg#toparrow"/></svg></button></div></footer><script defer="defer" src="https://fillvisa.com/library/assets/js/scripts.min.js?v&#x3D;ffcbea6c02c8178d10092962b235a5b0"></script><script>window.publiiThemeMenuConfig={mobileMenuMode:'overlay',animationSpeed:300,submenuWidth: 'auto',doubleClickTime:500,mobileMenuExpandableSubmenus:true,relatedContainerForOverlayMenuSelector:'.top'};</script><script>var images = document.querySelectorAll('img[loading]');
+        for (var i = 0; i < images.length; i++) {
+            if (images[i].complete) {
+                images[i].classList.add('is-loaded');
+            } else {
+                images[i].addEventListener('load', function () {
+                    this.classList.add('is-loaded');
+                }, false);
+            }
+        }</script><style>/* ========================================
+   FILLVISA FOOTER
+======================================== */
+
+.fv-footer {
+    margin-top: 5rem;
+    width: 100%;
+    background: #020617;
+    color: #d7dadc;
+    font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+}
+
+.fv-footer *,
+.fv-footer *::before,
+.fv-footer *::after {
+    box-sizing: border-box;
+}
+
+/* Main container */
+.fv-footer-inner {
+    width: 100%;
+    max-width: 1600px;
+    margin: 0 auto;
+    padding: 65px 40px 22px;
+}
+
+
+/* ========================================
+   DESKTOP GRID
+======================================== */
+
+.fv-footer-grid {
+    display: grid;
+
+    /*
+        Fluid columns rather than hard widths.
+        This prevents overflow as viewport shrinks.
+    */
+    grid-template-columns:
+        minmax(150px, 0.9fr)
+        minmax(190px, 1fr)
+        minmax(160px, 0.9fr)
+        minmax(220px, 1.1fr)
+        minmax(220px, 1.15fr);
+
+    gap: 40px 60px;
+}
+
+
+/* ========================================
+   HEADINGS
+======================================== */
+
+.fv-footer-column h4,
+.fv-footer-brand h4 {
+    margin: 0 0 24px;
+    padding: 0;
+
+    font-size: clamp(18px, 1.5vw, 23px);
+    line-height: 1.25;
+    font-weight: 700;
+
+    color: #e5e7eb;
+}
+
+
+/* ========================================
+   LINKS
+======================================== */
+
+.fv-footer-column ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.fv-footer-column li {
+    margin: 0 0 12px;
+    padding: 0;
+}
+
+.fv-footer-column a {
+    display: inline-block;
+
+    color: #6b87b5;
+    font-size: clamp(15px, 1.25vw, 20px);
+    line-height: 1.45;
+
+    text-decoration: none;
+
+    overflow-wrap: anywhere;
+
+    transition:
+        color 0.2s ease,
+        transform 0.2s ease;
+}
+
+.fv-footer-column a:hover {
+    color: #a8c0e8;
+}
+
+
+/* ========================================
+   BRAND
+======================================== */
+
+.fv-footer-brand p {
+    margin: 0;
+    max-width: 330px;
+
+    color: #5f79a4;
+
+    font-size: clamp(15px, 1.2vw, 19px);
+    line-height: 1.55;
+}
+
+
+/* ========================================
+   BOTTOM SECTION
+======================================== */
+
+.fv-footer-bottom {
+    min-height: 180px;
+
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+
+    gap: 30px;
+}
+
+
+/* Logo */
+
+.fv-footer-logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+
+    flex-shrink: 0;
+
+    color: #f8fafc;
+    font-size: clamp(20px, 1.7vw, 24px);
+    font-weight: 700;
+
+    text-decoration: none;
+}
+
+.fv-footer-logo-mark {
+    width: 31px;
+    height: 31px;
+
+    flex-shrink: 0;
+
+    border-radius: 3px;
+
+    background: #f8fafc;
+    color: #020617;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 18px;
+    font-weight: 900;
+}
+
+
+/* ========================================
+   SOCIALS
+======================================== */
+
+.fv-footer-socials {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+
+    flex-wrap: wrap;
+
+    gap: 10px;
+}
+
+.fv-social-btn {
+    width: 48px;
+    height: 48px;
+
+    flex-shrink: 0;
+
+    border: 0;
+    border-radius: 8px;
+
+    background: #334155;
+    color: #8297b7;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    text-decoration: none;
+    cursor: pointer;
+
+    transition:
+        background 0.2s ease,
+        color 0.2s ease,
+        transform 0.2s ease;
+}
+
+.fv-social-btn:hover {
+    background: #475569;
+    color: #ffffff;
+    transform: translateY(-2px);
+}
+
+.fv-social-btn svg {
+    width: 19px;
+    height: 19px;
+    fill: currentColor;
+}
+
+.fv-social-btn.fv-theme-btn {
+    border-radius: 50%;
+}
+
+
+/* ========================================
+   LARGE LAPTOP / SMALL DESKTOP
+   5 columns -> 3 columns
+======================================== */
+
+@media (max-width: 1200px) {
+
+    .fv-footer-inner {
+        padding-left: 32px;
+        padding-right: 32px;
+    }
+
+    .fv-footer-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 45px 50px;
+    }
+
+    /*
+       Let Blog and Fillvisa sit on second row
+       naturally.
+    */
+
+    .fv-footer-brand p {
+        max-width: 100%;
+    }
+}
+
+
+/* ========================================
+   TABLET
+   3 columns -> 2 columns
+======================================== */
+
+@media (max-width: 850px) {
+
+    .fv-footer {
+        margin-top: 4rem;
+    }
+
+    .fv-footer-inner {
+        padding: 36px 28px 24px;
+    }
+
+    .fv-footer-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 42px 40px;
+    }
+
+    .fv-footer-column h4,
+    .fv-footer-brand h4 {
+        margin-bottom: 18px;
+    }
+
+    /*
+        Remove manually inserted desktop line-breaks
+        so text can flow naturally on tablets.
+    */
+    .fv-footer-column br,
+    .fv-footer-brand br {
+        display: none;
+    }
+
+    .fv-footer-bottom {
+        min-height: 140px;
+    }
+}
+
+
+/* ========================================
+   SMALL TABLET / LARGE PHONE
+======================================== */
+
+@media (max-width: 650px) {
+
+    .fv-footer-inner {
+        padding-left: 22px;
+        padding-right: 22px;
+    }
+
+    .fv-footer-grid {
+        gap: 36px 24px;
+    }
+
+    .fv-footer-bottom {
+        margin-top: 50px;
+        min-height: auto;
+
+        align-items: center;
+    }
+
+    .fv-social-btn {
+        width: 44px;
+        height: 44px;
+    }
+}
+
+
+/* ========================================
+   MOBILE
+   2 columns -> 1 column
+======================================== */
+
+@media (max-width: 520px) {
+
+    .fv-footer {
+        margin-top: 3rem;
+    }
+
+    .fv-footer-inner {
+        padding: 34px 20px 25px;
+    }
+
+    .fv-footer-grid {
+        grid-template-columns: 1fr;
+        gap: 38px;
+    }
+
+    .fv-footer-column h4,
+    .fv-footer-brand h4 {
+        font-size: 20px;
+        margin-bottom: 16px;
+    }
+
+    .fv-footer-column li {
+        margin-bottom: 10px;
+    }
+
+    .fv-footer-column a {
+        font-size: 17px;
+    }
+
+    .fv-footer-brand p {
+        font-size: 17px;
+        max-width: 100%;
+    }
+
+
+    /* Bottom becomes stacked */
+
+    .fv-footer-bottom {
+        margin-top: 55px;
+
+        display: flex;
+        flex-direction: column;
+
+        align-items: flex-start;
+        justify-content: flex-start;
+
+        gap: 28px;
+    }
+
+    .fv-footer-socials {
+        width: 100%;
+        justify-content: flex-start;
+    }
+
+    .fv-footer-logo {
+        font-size: 22px;
+    }
+}
+
+
+/* ========================================
+   VERY SMALL PHONES
+======================================== */
+
+@media (max-width: 360px) {
+
+    .fv-footer-inner {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    .fv-social-btn {
+        width: 42px;
+        height: 42px;
+    }
+
+    .fv-footer-socials {
+        gap: 8px;
+    }
+
+    .fv-footer-column a,
+    .fv-footer-brand p {
+        font-size: 16px;
+    }
+}</style><footer class="fv-footer"><div class="fv-footer-inner"><div class="fv-footer-grid"><div class="fv-footer-column"><h4>Quick Links</h4><ul><li><a href="https://fillvisa.com/">Home</a></li><li><a href="https://github.com/athos2113/fillvisa-os/" target="_blank" rel="noopener">Install OS</a></li><li><a href="https://fillvisa.com/form/">All Forms</a></li><li><a href="https://fillvisa.com/cover-letter/">Cover Letter</a></li><li><a href="https://plus.fillvisa.com/" target="_blank" rel="noopener">Use Fillvisa Plus</a></li><li><a href="https://fillvisa.com/support/">❤️ Support</a></li><li><a href="https://blog.fillvisa.com/">Blog</a></li><li><a href="https://fillvisa.com/about/">About</a></li></ul></div><div class="fv-footer-column"><h4>Immigration Forms</h4><ul><li><a href="https://fillvisa.com/form/green-card" target="_blank" rel="noopener">Green-card Based</a></li><li><a href="https://fillvisa.com/form/travel-visa" target="_blank" rel="noopener">Travel &amp; Visa</a></li><li><a href="https://fillvisa.com/form/adoption" target="_blank" rel="noopener">Adoption-Based</a></li><li><a href="https://fillvisa.com/form/citizenship-naturalization" target="_blank" rel="noopener">Citizenship &amp; Naturalization<br>based</a></li><li><a href="https://fillvisa.com/form/pdf-form" target="_blank" rel="noopener">PDF-Based</a></li></ul></div><div class="fv-footer-column"><h4>Products</h4><ul><li><a href="https://fillvisa.com/" target="_blank" rel="noopener">Fillvisa Free</a></li><li><a href="https://plus.fillvisa.com/" target="_blank" rel="noopener">Fillvisa Plus</a></li><li><a href="https://github.com/athos2113/fillvisa-os/" target="_blank" rel="noopener">Fillvisa OS</a></li></ul></div><div class="fv-footer-column"><h4>Blog</h4><ul><li><a href="https://blog.fillvisa.com/why-fillvisa-is-free-forever/">Why Fillvisa is Free Forever</a></li><li><a href="https://blog.fillvisa.com/how-fillvisa-works/">Turning USCIS PDFs Into<br>Smart Web Forms</a></li><li><a href="https://blog.fillvisa.com/you-dont-need-adobe-acrobat/">You Don't Need Adobe<br>Acrobat Standard to Fill<br>Immigration Forms</a></li></ul></div><div class="fv-footer-brand"><h4>Fillvisa</h4><p>Free, open-source, privacy-first tools that make immigration paperwork easier and more accessible.</p></div></div><div class="fv-footer-bottom"><a href="https://blog.fillvisa.com/" class="fv-footer-logo"><span>Fillvisa</span></a><div class="fv-footer-socials"><a class="fv-social-btn" href="https://x.com/fillvisa" target="_blank" rel="noopener" aria-label="Twitter" title="Twitter"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231 5.45-6.231Zm-1.161 17.52h1.833L7.084 4.126H5.117L17.083 19.77Z"/></svg> </a><a class="fv-social-btn" href="https://www.reddit.com/r/fillvisa/" target="_blank" rel="noopener" aria-label="Reddit" title="Reddit"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 3.2 13.8 7c1.9.2 3.6.8 4.9 1.8a2.5 2.5 0 1 1 1.5 4.5v.5c0 3.3-3.7 6-8.2 6s-8.2-2.7-8.2-6v-.5a2.5 2.5 0 1 1 1.5-4.5A10.3 10.3 0 0 1 12 7l.9-5 3.6.8a1.9 1.9 0 1 1-.3 1.4l-1.7-.4ZM8.6 12a1.3 1.3 0 1 0 0 2.6 1.3 1.3 0 0 0 0-2.6Zm6.8 0a1.3 1.3 0 1 0 0 2.6 1.3 1.3 0 0 0 0-2.6Zm-7 4.1c.9.9 2.1 1.3 3.6 1.3s2.7-.4 3.6-1.3a.6.6 0 0 0-.9-.9c-.6.6-1.5.9-2.7.9s-2.1-.3-2.7-.9a.6.6 0 1 0-.9.9Z"/></svg> </a><a class="fv-social-btn" href="https://github.com/athos2113/fillvisa-os/" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .7a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.3c-3.3.7-4-1.4-4-1.4-.5-1.4-1.3-1.8-1.3-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.6.1-3.2 0 0 1-.3 3.3 1.2a11.4 11.4 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.6.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .7Z"/></svg></a></div></div></div></footer></body></html>

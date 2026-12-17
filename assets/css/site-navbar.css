@@ -1,0 +1,32 @@
+/* Main-site navbar, scoped to avoid Bootstrap and existing theme collisions. */
+.fv-site-header { background: #fff; box-shadow: 0 2px 4px rgba(2,6,23,.075); position: relative; z-index: 1002; padding: 8px; font: 400 16px/1.5 "Public Sans", sans-serif; }
+.fv-site-nav { box-sizing: border-box; display: flex; align-items: center; justify-content: space-between; gap: 24px; width: 100%; margin: auto; padding: 0 16px; min-height: 52px; }
+.fv-site-brand { display: inline-flex; align-items: center; flex-shrink: 0; padding: 5px 0; }
+.fv-site-brand img { display: block; width: 96px; height: auto; }
+.fv-site-links { display: flex; align-items: center; gap: 0; list-style: none; padding: 0; margin: 0; }
+.fv-site-links li { padding: 0; margin: 0; }
+.fv-site-links a { display: block; padding: 8px 12px; color: #334155; text-decoration: none; font: 500 16px/1.5 "Public Sans", sans-serif; white-space: nowrap; }
+.fv-site-links a:hover { color: #8b3dff; }
+.fv-site-links a.fv-site-create { margin-left: 16px; border: 1px solid #8b3dff; border-radius: 8px; padding: 8px 16px; font-weight: 600; background: #8b3dff; color: #fff; }
+.fv-site-links a.fv-site-create:hover { background: #7634d9; border-color: #6f31cc; color: #fff; }
+.fv-site-toggle, .fv-site-close { display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; margin: 0; padding: 8px; border: 0; border-radius: 8px; background: transparent; color: #334155; cursor: pointer; box-shadow: none; }
+.fv-site-toggle[hidden] { display: none; }
+.fv-site-header :is(a,button):focus-visible { outline: 3px solid #8b3dff; outline-offset: 3px; }
+.fv-site-drawer { box-sizing: border-box; position: fixed; inset: 0 auto 0 0; width: min(20rem, 100vw); max-width: 100vw; height: 100dvh; max-height: 100dvh; padding: 16px; margin: 0; border: 0; border-radius: 0; background: #fff; color: #334155; overflow-y: auto; }
+.fv-site-drawer:not([open]) { display: none; }
+.fv-site-drawer::backdrop { background: rgba(0,0,0,.5); }
+.fv-site-drawer-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 16px; }
+.fv-site-drawer .fv-site-links { display: block; }
+.fv-site-drawer .fv-site-links a { padding: 12px 0; }
+.fv-site-drawer .fv-site-links a.fv-site-create { margin: 16px 0 0; padding: 8px 16px; text-align: center; }
+html.fv-site-menu-open { overflow: hidden; }
+@media (min-width: 576px) { .fv-site-nav { max-width: 540px; } }
+@media (min-width: 768px) { .fv-site-nav { max-width: 720px; } }
+@media (min-width: 992px) { .fv-site-nav { max-width: 960px; } .fv-site-toggle { display: none; } }
+@media (min-width: 1200px) { .fv-site-nav { max-width: 1140px; } }
+@media (min-width: 1400px) { .fv-site-nav { max-width: 1320px; } }
+@media (max-width: 991px) {
+  .fv-site-nav { flex-wrap: wrap; gap: 8px; }
+  .fv-site-links--desktop { flex-wrap: wrap; width: 100%; }
+  .fv-site-header.fv-nav-ready .fv-site-links--desktop { display: none; }
+}

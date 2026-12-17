@@ -1,0 +1,55 @@
+/* Article layout only; inherits the installed Fillvisa design tokens. */
+.fv-form { padding-bottom: 16px; }
+.fv-form .wrapper { box-sizing: border-box; width: calc(100% - 2 * var(--page-margin, 24px)); max-width: var(--page-width, 1140px); margin-inline: auto; }
+.fv-form__intro { padding-block: 40px 36px; }
+.fv-form__breadcrumbs { color: var(--gray, #6b7280); font-size: 14px; margin-bottom: 28px; }
+.fv-form__breadcrumbs ol { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; }
+.fv-form__breadcrumbs li { margin: 0; padding: 0; overflow-wrap: anywhere; }
+.fv-form__breadcrumbs li + li::before { content: "/"; margin-right: 8px; }
+.fv-form__breadcrumbs a { color: inherit; }
+.fv-form__intro h1 { max-width: 920px; font-size: clamp(34px, 5vw, 60px); line-height: 1.12; letter-spacing: -.025em; margin: 0; overflow-wrap: anywhere; }
+.fv-form a:focus-visible, .fv-form summary:focus-visible { outline: 3px solid var(--color, #7371fc); outline-offset: 4px; }
+.fv-form__body section + section { margin-top: 48px; }
+.fv-form__body h2 { font-size: clamp(26px, 3vw, 34px); line-height: 1.2; letter-spacing: -.02em; margin: 48px 0 20px; }
+.fv-form__body h3 { font-size: 20px; line-height: 1.35; margin: 24px 0 12px; }
+.fv-form__body p { margin: 0 0 20px; }
+.fv-form__body a { color: var(--link-color-hover, #5955db); text-underline-offset: 3px; }
+.fv-form__body img { max-width: 100%; height: auto; }
+.fv-form__body details { padding: 20px 0; border-bottom: 1px solid var(--light, #e5e7eb); }
+.fv-form__body summary { cursor: pointer; font-weight: 600; line-height: 1.5; }
+.fv-form__body details[open] summary { margin-bottom: 14px; }
+.fv-form__body details p:last-child { margin-bottom: 0; }
+/* Chevron icon for FAQ dropdowns. */
+.fv-form__body summary { list-style: none; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.fv-form__body summary::-webkit-details-marker { display: none; }
+.fv-form__body summary::after { content: ""; flex: 0 0 auto; width: 16px; height: 16px; background-color: var(--gray, #57585a); -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") center/contain no-repeat; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") center/contain no-repeat; transition: transform .2s ease; }
+.fv-form__body details[open] summary::after { transform: rotate(180deg); }
+@media (max-width: 600px) {
+  .fv-form__intro { padding-top: 28px; }
+  .fv-form__body { margin-block: 40px; }
+  .fv-form__breadcrumbs { font-size: 12px; }
+}
+/* Editor content owns every section; wide embeds and a readable text column. */
+.fv-form__body { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 800px) minmax(0, 1fr); margin-block: 0 64px; font-size: 16px; line-height: 1.7; overflow-wrap: anywhere; }
+.fv-form__body > * { grid-column: 2; min-width: 0; }
+.fv-form__body > :is(iframe, figure:has(iframe), div:has(> iframe), p:has(> iframe)) { grid-column: 1 / -1; width: 100%; margin-inline: 0; }
+.fv-form__body iframe { display: block; width: 100%; max-width: 100%; border: 0; border-radius: 12px; margin-block: 24px; }
+.fv-form__body img[loading] { opacity: 1; }
+.fv-form__body > p:first-child { color: var(--gray, #6b7280); font-size: 17px; }
+.fv-form__body :is(ul, ol) { padding-left: 1.5em; }
+.fv-form__body li { margin-bottom: 8px; }
+.fv-form__body :is(pre, table) { max-width: 100%; overflow-x: auto; }
+@media (max-width: 600px) { .fv-form__body { margin-block: 0 40px; } }
+
+/* Shared banner for default posts and Form Template posts. */
+.fv-practice-cta { box-sizing: border-box; width: calc(100% - 2 * var(--page-margin, 24px)); max-width: var(--page-width, 1140px); margin: 48px auto 32px; display: flex; align-items: center; justify-content: space-between; gap: 24px 40px; padding: clamp(24px, 4vw, 36px); border-radius: 24px; background: #edf0ff; }
+.fv-practice-cta > div { min-width: 0; }
+.fv-practice-cta h2 { margin: 0 0 10px; color: var(--headings-color, #080808); font-size: clamp(23px, 2.6vw, 28px); line-height: 1.25; letter-spacing: -.02em; }
+.fv-practice-cta p { margin: 0; color: var(--text-color, #1f2937); font-size: 16px; line-height: 1.6; }
+.fv-practice-cta > a { display: inline-flex; align-items: center; justify-content: center; gap: 12px; flex-shrink: 0; padding: 12px 22px; border: 1px solid currentColor; border-radius: 12px; color: #5452b6; font-size: 15px; font-weight: 600; line-height: 1.5; text-decoration: none; text-align: center; }
+.fv-practice-cta > a:hover { background: #5452b6; border-color: #5452b6; color: #fff; }
+.fv-practice-cta > a:focus-visible { outline: 3px solid var(--color, #7371fc); outline-offset: 4px; }
+@media (max-width: 700px) {
+  .fv-practice-cta { flex-direction: column; align-items: flex-start; }
+  .fv-practice-cta > a { max-width: 100%; }
+}
