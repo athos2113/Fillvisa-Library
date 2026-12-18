@@ -3,243 +3,465 @@
     <title>Fillvisa Library</title>
     <link href="https://fillvisa.com/library/feed.xml" rel="self" />
     <link href="https://fillvisa.com/library" />
-    <updated>2026-12-17T14:49:07+05:30</updated>
+    <updated>2026-12-16T15:24:04+05:30</updated>
     <author>
         <name>Junaid Khan</name>
     </author>
     <id>https://fillvisa.com/library</id>
 
     <entry>
-        <title>1How to fill sample DS-160 form</title>
+        <title>Cuestionario I-485 para clientes de inmigración</title>
         <author>
             <name>Junaid Khan</name>
         </author>
-        <link href="https://fillvisa.com/library/how-to-fill-sample-ds-160-form/"/>
-        <id>https://fillvisa.com/library/how-to-fill-sample-ds-160-form/</id>
-            <category term="Sample Forms"/>
-            <category term="Fake Visa"/>
+        <link href="https://fillvisa.com/library/i-485-client-intake-2/"/>
+        <id>https://fillvisa.com/library/i-485-client-intake-2/</id>
+            <category term="Español"/>
+            <category term="Client Intake Templates"/>
+
+        <updated>2026-12-16T15:05:09+05:30</updated>
+            <summary type="html">
+                <![CDATA[
+                    Recopile información de sus clientes para solicitudes de ajuste de estatus con este formulario I-485 gratuito e interactivo. Personalice el cuestionario con sus propias instrucciones y compártalo directamente con sus clientes. Usar esta plantilla → Diseñado para abogados de inmigración, asistentes legales y preparadores de&hellip;
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                <p data-pm-slice="1 1 []">Recopile información de sus clientes para solicitudes de ajuste de estatus con este formulario I-485 gratuito e interactivo. Personalice el cuestionario con sus propias instrucciones y compártalo directamente con sus clientes.</p>
+<p><a href="https://fillvisa.com/form/i-485/info-about-you?lang=es&amp;read=yes#share=gasjsA4gPbwoQMJbZE_iJA,XfEI8OacjAmJ3lr1-Zd_HOSMEID7yve2BMVkh01KbIE" class="template-cta"> Usar esta plantilla → </a></p>
+<div class="post__iframe"><iframe width="100%" height="800" style="border: 0; border-radius: 12px;" src="https://fillvisa.com/form/i-485/info-about-you?lang=es&amp;read=yes&amp;embed=1#share=gasjsA4gPbwoQMJbZE_iJA,XfEI8OacjAmJ3lr1-Zd_HOSMEID7yve2BMVkh01KbIE" title="I-485 walkthrough" loading="lazy" allowfullscreen="allowfullscreen"></iframe></div>
+<h2 data-pm-slice="1 1 []">Acerca de esta plantilla</h2>
+<p data-pm-slice="1 1 []">Diseñado para abogados de inmigración, asistentes legales y preparadores de documentos migratorios, este cuestionario sigue la estructura del Formulario I-485 de USCIS, Solicitud de Registro de Residencia Permanente o Ajuste de Estatus.</p>
+<p data-pm-slice="1 1 []">El cuestionario recopila información personal, historial de domicilios y empleo, historial migratorio, información familiar y datos relacionados con la elegibilidad y admisibilidad.</p>
+<p>En lugar de enviar archivos PDF en blanco o crear cuestionarios desde cero, ofrezca a sus clientes un formulario interactivo en español que puedan completar directamente desde su navegador.</p>
+<h2 data-pm-slice="1 1 []">Cómo utilizar esta plantilla</h2>
+<ol start="1" data-spread="false" data-pm-slice="3 3 []">
+<li>
+<p>Abra la plantilla en Fillvisa.</p>
+</li>
+<li>
+<p>Agregue sus propias notas, instrucciones y explicaciones.</p>
+</li>
+<li>
+<p>Genere un enlace y compártalo con su cliente.</p>
+</li>
+<li>
+<p>Pida a su cliente que le envíe el cuestionario completado de forma privada mediante un enlace o archivo PDF.</p>
+</li>
+</ol>
+<p><a href="https://fillvisa.com/form/i-485/info-about-you?lang=es&amp;read=yes#share=gasjsA4gPbwoQMJbZE_iJA,XfEI8OacjAmJ3lr1-Zd_HOSMEID7yve2BMVkh01KbIE" class="template-cta"> Usar esta plantilla → </a></p>
+<h2 data-pm-slice="1 1 []">¿Necesita un portal para clientes?</h2>
+<p data-pm-slice="1 1 []">Con <a href="https://plus.fillvisa.com/">Fillvisa Plus</a>, puede invitar a sus clientes a un portal con acceso mediante inicio de sesión, colaborar en el mismo formulario y reutilizar la información de sus clientes en múltiples solicitudes de inmigración, sin intercambiar nuevos enlaces después de cada modificación.</p>
+            ]]>
+        </content>
+    </entry>
+    <entry>
+        <title>G-28 Client Intake Questionnaire</title>
+        <author>
+            <name>Junaid Khan</name>
+        </author>
+        <link href="https://fillvisa.com/library/g-28-client-intake-questionnaire/"/>
+        <id>https://fillvisa.com/library/g-28-client-intake-questionnaire/</id>
             <category term="English"/>
-            <category term="DS-160"/>
+            <category term="Client Intake Templates"/>
 
-        <updated>2026-12-14T11:25:10+05:30</updated>
+        <updated>2026-12-15T21:45:55+05:30</updated>
             <summary type="html">
                 <![CDATA[
-                    Welcome to this tutorial, guys 🙋‍♀️👋
+                    Collect client information for immigration representation with this free, interactive G-28 intake form. Customize the questionnaire with your own instructions and share it directly with your clients. Use this template → Designed for immigration attorneys, accredited representatives and their support staff, this intake questionnaire follows&hellip;
                 ]]>
             </summary>
         <content type="html">
             <![CDATA[
-                <p>Welcome to this tutorial, guys 🙋‍♀️👋</p>
+                <p>Collect client information for immigration representation with this free, interactive G-28 intake form. Customize the questionnaire with your own instructions and share it directly with your clients.</p>
+<p><a href="https://fillvisa.com/form/g-28/info-attorney?lang=en&amp;read=yes#share=TlwR8jtXtTB_ks6S7iIiyA,zMq4sXJ3gWrB1AJiM7jSr4u4mBeyYM5NPoBAs5syO5s" class="template-cta"> Use this template → </a></p>
+<div class="post__iframe"><iframe width="100%" height="800" style="border: 0; border-radius: 12px;" src="https://fillvisa.com/form/g-28/info-attorney?lang=en&amp;read=yes&amp;embed=1#share=TlwR8jtXtTB_ks6S7iIiyA,zMq4sXJ3gWrB1AJiM7jSr4u4mBeyYM5NPoBAs5syO5s" title="G-28 walkthrough" loading="lazy" allowfullscreen="allowfullscreen"></iframe></div>
+<h2>About this template</h2>
+<p>Designed for immigration attorneys, accredited representatives and their support staff, this intake questionnaire follows the structure of USCIS Form G-28, Notice of Entry of Appearance as Attorney or Accredited Representative.</p>
+<p>The questionnaire covers attorney or accredited representative information, client details, contact information, immigration matters and preferences for receiving USCIS notices and documents.</p>
+<p>Instead of sending blank PDFs or requesting client information separately, use an interactive, multilingual form that can be completed directly in a web browser.</p>
+<h2>How to use this template</h2>
+<ol start="1">
+<li>
+<p>Open the template in Fillvisa.</p>
+</li>
+<li>
+<p>Add your professional information, field notes and instructions.</p>
+</li>
+<li>
+<p>Generate a shareable link and send it to your client.</p>
+</li>
+<li>
+<p>Have your client complete their information and return the questionnaire privately for your review.</p>
+</li>
+</ol>
+<p><a href="https://fillvisa.com/form/g-28/info-attorney?lang=en&amp;read=yes#share=TlwR8jtXtTB_ks6S7iIiyA,zMq4sXJ3gWrB1AJiM7jSr4u4mBeyYM5NPoBAs5syO5s" class="template-cta"> Use this template → </a></p>
+<h2>Need a dedicated client portal?</h2>
+<p>With <a href="https://plus.fillvisa.com/">Fillvisa Plus</a>, invite clients to a login-based portal, collaborate on the same form, and reuse client information across multiple immigration applications — without exchanging new form links after every change.</p>
             ]]>
         </content>
     </entry>
     <entry>
-        <title>Sample DS-160 for an F-1 Student from India</title>
+        <title>G-1650 ACH Payment Authorization Form</title>
         <author>
             <name>Junaid Khan</name>
         </author>
-        <link href="https://fillvisa.com/library/sample-ds-160-for-an-f-1-student-from-india/"/>
-        <id>https://fillvisa.com/library/sample-ds-160-for-an-f-1-student-from-india/</id>
-            <category term="Student Visas"/>
-            <category term="Sample Forms"/>
-            <category term="DS-160"/>
+        <link href="https://fillvisa.com/library/g-1650-ach-payment-authorization-form/"/>
+        <id>https://fillvisa.com/library/g-1650-ach-payment-authorization-form/</id>
+            <category term="English"/>
+            <category term="Client Intake Templates"/>
 
-        <updated>2026-12-14T11:17:41+05:30</updated>
+        <updated>2026-12-15T21:42:45+05:30</updated>
             <summary type="html">
                 <![CDATA[
-                    Layout preview. This entry uses fictional details to demonstrate the guide layout. It is not a completed form or filing instructions. A fictional applicant from India preparing for a university program in the United States. Aarav Mehta is a fictional person created for this preview.
+                    Prepare USCIS ACH payment authorizations with this free, interactive G-1650 form. Customize the form with your own instructions to help clients understand the bank account payment authorization process. Use this template → Designed for immigration attorneys, paralegals and document preparers, this template follows the structure&hellip;
                 ]]>
             </summary>
         <content type="html">
             <![CDATA[
-                <p class="msg msg--info"><strong>Layout preview.</strong> This entry uses fictional details to demonstrate the guide layout. It is not a completed form or filing instructions.</p><h2>Applicant scenario</h2><p>A fictional applicant from India preparing for a university program in the United States.</p><table><thead><tr><th>Example detail</th><th>Fictional value</th></tr></thead><tbody><tr><td>Name</td><td>Aarav Mehta</td></tr><tr><td>Resource</td><td>DS-160</td></tr><tr><td>Scenario</td><td>A fictional applicant from India preparing for a university program in the United States.</td></tr></tbody></table><h2>Explore the example</h2><details><summary>1. Applicant profile</summary><p>Aarav Mehta is a fictional person created for this preview. The scenario summary helps readers compare examples.</p></details><details><summary>2. Form sections</summary><p>The reviewed sample and field-by-field annotations will appear here.</p></details><details><summary>3. Review the example</summary><p>A complete resource will explain the example’s assumptions and link to the applicable official instructions.</p></details>
+                <p>Prepare USCIS ACH payment authorizations with this free, interactive G-1650 form. Customize the form with your own instructions to help clients understand the bank account payment authorization process.</p>
+<p><a href="https://fillvisa.com/form/g-1650/form?lang=en&amp;read=yes#share=pSbCJC4X_IKa2ZD194VCcg,2rBrZYfmUBlm4KSRLGFOiq1kAPvRbtP2eBUulRP1B_k" class="template-cta"> Use this template → </a></p>
+<div class="post__iframe"><iframe width="100%" height="800" style="border: 0; border-radius: 12px;" src="https://fillvisa.com/form/g-1650/form?lang=en&amp;read=yes&amp;embed=1#share=pSbCJC4X_IKa2ZD194VCcg,2rBrZYfmUBlm4KSRLGFOiq1kAPvRbtP2eBUulRP1B_k" title="G-1650 walkthrough" loading="lazy" allowfullscreen="allowfullscreen"></iframe></div>
+<h2>About this template</h2>
+<p>Designed for immigration attorneys, paralegals and document preparers, this template follows the structure of USCIS Form G-1650, Authorization for ACH Transactions.</p>
+<p>The form covers applicant information, bank account holder details, routing number, account number, account type and authorized payment amount.</p>
+<p>Instead of sending blank PDFs, give your clients an interactive, multilingual form they can complete directly in their browser.</p>
+<h2>How to use this template</h2>
+<ol start="1">
+<li>
+<p>Open the template in Fillvisa.</p>
+</li>
+<li>
+<p>Add your own field notes, payment instructions and explanations.</p>
+</li>
+<li>
+<p>Share the blank form link with your client.</p>
+</li>
+<li>
+<p>Have your client complete the payment authorization and return it through an appropriate secure channel.</p>
+</li>
+</ol>
+<p><a href="https://fillvisa.com/form/g-1650/form?lang=en&amp;read=yes#share=pSbCJC4X_IKa2ZD194VCcg,2rBrZYfmUBlm4KSRLGFOiq1kAPvRbtP2eBUulRP1B_k" class="template-cta"> Use this template → </a></p>
             ]]>
         </content>
     </entry>
     <entry>
-        <title>Sample DS-160 for a Family Vacation</title>
+        <title>G-1450 Credit Card Payment Form</title>
         <author>
             <name>Junaid Khan</name>
         </author>
-        <link href="https://fillvisa.com/library/sample-ds-160-for-a-family-vacation/"/>
-        <id>https://fillvisa.com/library/sample-ds-160-for-a-family-vacation/</id>
-            <category term="Visitor Visas"/>
-            <category term="Sample Forms"/>
-            <category term="DS-160"/>
+        <link href="https://fillvisa.com/library/g-1450-credit-card-payment-form/"/>
+        <id>https://fillvisa.com/library/g-1450-credit-card-payment-form/</id>
+            <category term="English"/>
+            <category term="Client Intake Templates"/>
 
-        <updated>2026-12-14T11:16:41+05:30</updated>
+        <updated>2026-12-15T21:36:04+05:30</updated>
             <summary type="html">
                 <![CDATA[
-                    Layout preview. This entry uses fictional details to demonstrate the guide layout. It is not a completed form or filing instructions. A fictional visitor planning a short family holiday. Maya Rao is a fictional person created for this preview. The scenario summary helps readers compare&hellip;
+                    Prepare USCIS credit card payment authorizations with this free, interactive G-1450 form. Customize the form with your own instructions to help clients understand the payment authorization process. Use this template → Designed for immigration attorneys, paralegals and document preparers, this template follows the structure of&hellip;
                 ]]>
             </summary>
         <content type="html">
             <![CDATA[
-                <p class="msg msg--info"><strong>Layout preview.</strong> This entry uses fictional details to demonstrate the guide layout. It is not a completed form or filing instructions.</p><h2>Applicant scenario</h2><p>A fictional visitor planning a short family holiday.</p><table><thead><tr><th>Example detail</th><th>Fictional value</th></tr></thead><tbody><tr><td>Name</td><td>Maya Rao</td></tr><tr><td>Resource</td><td>DS-160</td></tr><tr><td>Scenario</td><td>A fictional visitor planning a short family holiday.</td></tr></tbody></table><h2>Explore the example</h2><details><summary>1. Applicant profile</summary><p>Maya Rao is a fictional person created for this preview. The scenario summary helps readers compare examples.</p></details><details><summary>2. Form sections</summary><p>The reviewed sample and field-by-field annotations will appear here.</p></details><details><summary>3. Review the example</summary><p>A complete resource will explain the example’s assumptions and link to the applicable official instructions.</p></details>
+                <p>Prepare USCIS credit card payment authorizations with this free, interactive G-1450 form. Customize the form with your own instructions to help clients understand the payment authorization process.</p>
+<p><a href="https://fillvisa.com/form/g-1450/form?lang=en&amp;read=yes#share=di6kdjT1s36oxKZymArAJg,EjfD_Yd9iRioV1N-kT9-hF7uQywVap1wQT610w4d_VM" class="template-cta"> Use this template → </a></p>
+<div class="post__iframe"><iframe width="100%" height="800" style="border: 0; border-radius: 12px;" src="https://fillvisa.com/form/g-1450/form?lang=en&amp;read=yes&amp;embed=1#share=di6kdjT1s36oxKZymArAJg,EjfD_Yd9iRioV1N-kT9-hF7uQywVap1wQT610w4d_VM" title="G-1450 walkthrough" loading="lazy" allowfullscreen="allowfullscreen"></iframe></div>
+<h2>About this template</h2>
+<p>Designed for immigration attorneys, paralegals and document preparers, this template follows the structure of USCIS Form G-1450, Authorization for Credit Card Transactions.</p>
+<p>The form covers applicant information, cardholder details, billing address, credit card information and authorized payment amount.</p>
+<p>Instead of sending blank PDFs, give your clients an interactive, multilingual form they can complete directly in their browser.</p>
+<h2>How to use this template</h2>
+<ol start="1">
+<li>
+<p>Open the template in Fillvisa.</p>
+</li>
+<li>
+<p>Add your own field notes, payment instructions and explanations.</p>
+</li>
+<li>
+<p>Share the blank form link with your client.</p>
+</li>
+<li>
+<p>Have your client complete the payment authorization and return it through an appropriate secure channel.</p>
+</li>
+</ol>
+<p><a href="https://fillvisa.com/form/g-1450/form?lang=en&amp;read=yes#share=di6kdjT1s36oxKZymArAJg,EjfD_Yd9iRioV1N-kT9-hF7uQywVap1wQT610w4d_VM" class="template-cta"> Use this template → </a></p>
             ]]>
         </content>
     </entry>
     <entry>
-        <title>Sample Form I-864 for a Joint Sponsor</title>
+        <title>I-907 Client Intake Questionnaire</title>
         <author>
             <name>Junaid Khan</name>
         </author>
-        <link href="https://fillvisa.com/library/sample-form-i-864-for-a-joint-sponsor/"/>
-        <id>https://fillvisa.com/library/sample-form-i-864-for-a-joint-sponsor/</id>
-            <category term="Sample Forms"/>
-            <category term="Marriage-Based Green Card"/>
-            <category term="Form I-864"/>
-            <category term="Financial Sponsorship"/>
+        <link href="https://fillvisa.com/library/i-907-client-intake-questionnaire/"/>
+        <id>https://fillvisa.com/library/i-907-client-intake-questionnaire/</id>
+            <category term="English"/>
+            <category term="Client Intake Templates"/>
 
-        <updated>2026-12-14T11:15:41+05:30</updated>
+        <updated>2026-12-15T19:15:56+05:30</updated>
             <summary type="html">
                 <![CDATA[
-                    Layout preview. This entry uses fictional details to demonstrate the guide layout. It is not a completed form or filing instructions. A fictional joint sponsor with salaried employment, presented alongside a separate petitioner. Jordan Rivera is a fictional person created for this preview. The scenario&hellip;
+                    Collect client information for premium processing requests with this free, interactive I-907 intake form. Customize the questionnaire with your own instructions and share it directly with your clients. Use this template → Designed for immigration attorneys, paralegals and document preparers, this intake questionnaire follows the&hellip;
                 ]]>
             </summary>
         <content type="html">
             <![CDATA[
-                <p class="msg msg--info"><strong>Layout preview.</strong> This entry uses fictional details to demonstrate the guide layout. It is not a completed form or filing instructions.</p><h2>Applicant scenario</h2><p>A fictional joint sponsor with salaried employment, presented alongside a separate petitioner.</p><table><thead><tr><th>Example detail</th><th>Fictional value</th></tr></thead><tbody><tr><td>Name</td><td>Jordan Rivera</td></tr><tr><td>Resource</td><td>Form I-864</td></tr><tr><td>Scenario</td><td>A fictional joint sponsor with salaried employment, presented alongside a separate petitioner.</td></tr></tbody></table><h2>Explore the example</h2><details><summary>1. Applicant profile</summary><p>Jordan Rivera is a fictional person created for this preview. The scenario summary helps readers compare examples.</p></details><details><summary>2. Form sections</summary><p>The reviewed sample and field-by-field annotations will appear here.</p></details><details><summary>3. Review the example</summary><p>A complete resource will explain the example’s assumptions and link to the applicable official instructions.</p></details>
+                <p>Collect client information for premium processing requests with this free, interactive I-907 intake form. Customize the questionnaire with your own instructions and share it directly with your clients.</p>
+<p><a href="https://fillvisa.com/form/i-907/person-filling?lang=en&amp;read=yes#share=6K8FBt-WRlA_BBwihj7n_Q,Kkaod-2j-zzVc4T6EhLh4v_jCI5TPrfh9Dp4HjRMpIs" class="template-cta"> Use this template → </a></p>
+<div class="post__iframe"><iframe width="100%" height="800" style="border: 0; border-radius: 12px;" src="https://fillvisa.com/form/i-907/person-filling?lang=en&amp;read=yes&amp;embed=1#share=6K8FBt-WRlA_BBwihj7n_Q,Kkaod-2j-zzVc4T6EhLh4v_jCI5TPrfh9Dp4HjRMpIs" title="I-907 walkthrough" loading="lazy" allowfullscreen="allowfullscreen"></iframe></div>
+<h2>About this template</h2>
+<p>Designed for immigration attorneys, paralegals and document preparers, this intake questionnaire follows the structure of USCIS Form I-907, Request for Premium Processing Service.</p>
+<p>The questionnaire covers requester information, contact details, the underlying immigration application or petition, receipt numbers, beneficiary information and requested classification.</p>
+<p>Instead of sending blank PDFs or creating questionnaires from scratch, give your clients an interactive, multilingual form they can complete directly in their browser.</p>
+<h2>How to use this template</h2>
+<ol start="1">
+<li>
+<p>Open the template in Fillvisa.</p>
+</li>
+<li>
+<p>Add your own field notes, instructions and explanations.</p>
+</li>
+<li>
+<p>Generate a shareable link and send it to your client.</p>
+</li>
+<li>
+<p>Have your client return the completed questionnaire privately as a shareable link or PDF.</p>
+</li>
+</ol>
+<p><a href="https://fillvisa.com/form/i-907/person-filling?lang=en&amp;read=yes#share=6K8FBt-WRlA_BBwihj7n_Q,Kkaod-2j-zzVc4T6EhLh4v_jCI5TPrfh9Dp4HjRMpIs" class="template-cta"> Use this template → </a></p>
+<h2>Need a dedicated client portal?</h2>
+<p>With <a href="https://plus.fillvisa.com/">Fillvisa Plus</a>, invite clients to a login-based portal, collaborate on the same form, and reuse client information across multiple immigration applications — without exchanging new form links after every change.</p>
             ]]>
         </content>
     </entry>
     <entry>
-        <title>Sample Form I-864 for a Self-Employed Sponsor</title>
+        <title>G-1145 Client Intake Questionnaire</title>
         <author>
             <name>Junaid Khan</name>
         </author>
-        <link href="https://fillvisa.com/library/sample-form-i-864-for-a-self-employed-sponsor/"/>
-        <id>https://fillvisa.com/library/sample-form-i-864-for-a-self-employed-sponsor/</id>
-            <category term="Sample Forms"/>
-            <category term="Form I-864"/>
-            <category term="Financial Sponsorship"/>
+        <link href="https://fillvisa.com/library/g-1145-client-intake-questionnaire/"/>
+        <id>https://fillvisa.com/library/g-1145-client-intake-questionnaire/</id>
+            <category term="English"/>
+            <category term="Client Intake Templates"/>
 
-        <updated>2026-12-14T11:14:41+05:30</updated>
+        <updated>2026-12-15T19:14:25+05:30</updated>
             <summary type="html">
                 <![CDATA[
-                    Layout preview. This entry uses fictional details to demonstrate the guide layout. It is not a completed form or filing instructions. A fictional sponsor who operates a small design business. Taylor Morgan is a fictional person created for this preview. The scenario summary helps readers&hellip;
+                    Collect client contact information for USCIS electronic notifications with this free, interactive G-1145 intake form. Customize the questionnaire with your own instructions and share it directly with your clients. Use this template → Designed for immigration attorneys, paralegals and document preparers, this intake questionnaire follows&hellip;
                 ]]>
             </summary>
         <content type="html">
             <![CDATA[
-                <p class="msg msg--info"><strong>Layout preview.</strong> This entry uses fictional details to demonstrate the guide layout. It is not a completed form or filing instructions.</p><h2>Applicant scenario</h2><p>A fictional sponsor who operates a small design business.</p><table><thead><tr><th>Example detail</th><th>Fictional value</th></tr></thead><tbody><tr><td>Name</td><td>Taylor Morgan</td></tr><tr><td>Resource</td><td>Form I-864</td></tr><tr><td>Scenario</td><td>A fictional sponsor who operates a small design business.</td></tr></tbody></table><h2>Explore the example</h2><details><summary>1. Applicant profile</summary><p>Taylor Morgan is a fictional person created for this preview. The scenario summary helps readers compare examples.</p></details><details><summary>2. Form sections</summary><p>The reviewed sample and field-by-field annotations will appear here.</p></details><details><summary>3. Review the example</summary><p>A complete resource will explain the example’s assumptions and link to the applicable official instructions.</p></details>
+                <p>Collect client contact information for USCIS electronic notifications with this free, interactive G-1145 intake form. Customize the questionnaire with your own instructions and share it directly with your clients.</p>
+<p><a href="https://fillvisa.com/form/g-1145/form?lang=en&amp;read=yes#share=pQpJQ4vAt7g2GQHQ9mIu8w,qMhMu9VXoW_S3EuNfy8HMNapMwhMoqDa1CSIAFbRsa0" class="template-cta"> Use this template → </a></p>
+<div class="post__iframe"><iframe width="100%" height="800" style="border: 0; border-radius: 12px;" src="https://fillvisa.com/form/g-1145/form?lang=en&amp;read=yes&amp;embed=1#share=pQpJQ4vAt7g2GQHQ9mIu8w,qMhMu9VXoW_S3EuNfy8HMNapMwhMoqDa1CSIAFbRsa0" title="G-1145 walkthrough" loading="lazy" allowfullscreen="allowfullscreen"></iframe></div>
+<h2>About this template</h2>
+<p>Designed for immigration attorneys, paralegals and document preparers, this intake questionnaire follows the structure of USCIS Form G-1145, E-Notification of Application/Petition Acceptance.</p>
+<p>The questionnaire collects the applicant's or petitioner's full name, email address and mobile phone number for receiving electronic notifications when USCIS accepts an eligible application or petition.</p>
+<p>Instead of sending blank PDFs or requesting contact information separately, give your clients an interactive, multilingual form they can complete directly in their browser.</p>
+<h2>How to use this template</h2>
+<ol start="1">
+<li>
+<p>Open the template in Fillvisa.</p>
+</li>
+<li>
+<p>Add your own field notes, instructions and explanations.</p>
+</li>
+<li>
+<p>Generate a shareable link and send it to your client.</p>
+</li>
+<li>
+<p>Have your client return the completed questionnaire privately as a shareable link or PDF.</p>
+</li>
+</ol>
+<p><a href="https://fillvisa.com/form/g-1145/form?lang=en&amp;read=yes#share=pQpJQ4vAt7g2GQHQ9mIu8w,qMhMu9VXoW_S3EuNfy8HMNapMwhMoqDa1CSIAFbRsa0" class="template-cta"> Use this template → </a></p>
+<h2>Need a dedicated client portal?</h2>
+<p>With <a href="https://plus.fillvisa.com/">Fillvisa Plus</a>, invite clients to a login-based portal, collaborate on the same form, and reuse client information across multiple immigration applications — without exchanging new form links after every change.</p>
             ]]>
         </content>
     </entry>
     <entry>
-        <title>How to Fill Out Form I-864: Step-by-Step Guide</title>
+        <title>AR-11 Client Intake Questionnaire</title>
         <author>
             <name>Junaid Khan</name>
         </author>
-        <link href="https://fillvisa.com/library/how-to-fill-out-form-i-864-step-by-step-guide/"/>
-        <id>https://fillvisa.com/library/how-to-fill-out-form-i-864-step-by-step-guide/</id>
-            <category term="Step-by-Step Guides"/>
-            <category term="Form I-864"/>
-            <category term="Financial Sponsorship"/>
+        <link href="https://fillvisa.com/library/ar-11-client-intake-questionnaire/"/>
+        <id>https://fillvisa.com/library/ar-11-client-intake-questionnaire/</id>
+            <category term="English"/>
+            <category term="Client Intake Templates"/>
 
-        <updated>2026-12-14T11:13:41+05:30</updated>
+        <updated>2026-12-15T19:13:23+05:30</updated>
             <summary type="html">
                 <![CDATA[
-                    Layout preview. This entry uses fictional details to demonstrate the guide layout. It is not a completed form or filing instructions. A preview of the layout for a full financial sponsorship walkthrough. This preview shows the article structure; the full walkthrough has not been authored.
+                    Collect updated address information from clients with this free, interactive AR-11 intake form. Customize the questionnaire with your own instructions and share it directly with your clients. Use this template → Designed for immigration attorneys, paralegals and document preparers, this intake questionnaire follows the structure&hellip;
                 ]]>
             </summary>
         <content type="html">
             <![CDATA[
-                <p class="msg msg--info"><strong>Layout preview.</strong> This entry uses fictional details to demonstrate the guide layout. It is not a completed form or filing instructions.</p><h2>About this guide</h2><p>A preview of the layout for a full financial sponsorship walkthrough.</p><h2>Walkthrough outline</h2><ol><li>Introduce the scenario and source documents.</li><li>Walk through the form sections with annotated examples.</li><li>Summarize the review steps and official references.</li></ol><p>This preview shows the article structure; the full walkthrough has not been authored.</p>
+                <p>Collect updated address information from clients with this free, interactive AR-11 intake form. Customize the questionnaire with your own instructions and share it directly with your clients.</p>
+<p><a href="https://fillvisa.com/form/ar-11/form?lang=en&amp;read=yes#share=sQjQNLZp6wMOhOonR7-Qcw,OlbsR64OvGvhJfT_L_VxOc0GITDdeLOLc6s0YSlhAFo" class="template-cta"> Use this template → </a></p>
+<div class="post__iframe"><iframe width="100%" height="800" style="border: 0; border-radius: 12px;" src="https://fillvisa.com/form/ar-11/form?lang=en&amp;read=yes&amp;embed=1#share=sQjQNLZp6wMOhOonR7-Qcw,OlbsR64OvGvhJfT_L_VxOc0GITDdeLOLc6s0YSlhAFo" title="AR-11 walkthrough" loading="lazy" allowfullscreen="allowfullscreen"></iframe></div>
+<h2>About this template</h2>
+<p>Designed for immigration attorneys, paralegals and document preparers, this intake questionnaire follows the structure of USCIS Form AR-11, Alien's Change of Address Card.</p>
+<p>The questionnaire covers personal information, Alien Registration Number (A-Number), previous address, new physical address and mailing address.</p>
+<p>Instead of sending blank PDFs or collecting address changes over email, give your clients an interactive, multilingual form they can complete directly in their browser.</p>
+<h2>How to use this template</h2>
+<ol start="1">
+<li>
+<p>Open the template in Fillvisa.</p>
+</li>
+<li>
+<p>Add your own field notes, instructions and explanations.</p>
+</li>
+<li>
+<p>Generate a shareable link and send it to your client.</p>
+</li>
+<li>
+<p>Have your client return the completed questionnaire privately as a shareable link or PDF.</p>
+</li>
+</ol>
+<p><a href="https://fillvisa.com/form/ar-11/form?lang=en&amp;read=yes#share=sQjQNLZp6wMOhOonR7-Qcw,OlbsR64OvGvhJfT_L_VxOc0GITDdeLOLc6s0YSlhAFo" class="template-cta"> Use this template → </a></p>
+<h2>Need a dedicated client portal?</h2>
+<p>With <a href="https://plus.fillvisa.com/">Fillvisa Plus</a>, invite clients to a login-based portal, collaborate on the same form, and reuse client information across multiple immigration applications — without exchanging new form links after every change.</p>
             ]]>
         </content>
     </entry>
     <entry>
-        <title>Understanding Household Size on Form I-864</title>
+        <title>I-912 Client Intake Questionnaire</title>
         <author>
             <name>Junaid Khan</name>
         </author>
-        <link href="https://fillvisa.com/library/understanding-household-size-on-form-i-864/"/>
-        <id>https://fillvisa.com/library/understanding-household-size-on-form-i-864/</id>
-            <category term="Form I-864"/>
-            <category term="Financial Sponsorship"/>
-            <category term="Field Explanations"/>
+        <link href="https://fillvisa.com/library/i-912-client-intake-questionnaire/"/>
+        <id>https://fillvisa.com/library/i-912-client-intake-questionnaire/</id>
+            <category term="English"/>
+            <category term="Client Intake Templates"/>
 
-        <updated>2026-12-14T11:12:41+05:30</updated>
+        <updated>2026-12-15T19:09:44+05:30</updated>
             <summary type="html">
                 <![CDATA[
-                    Layout preview. This entry uses fictional details to demonstrate the guide layout. It is not a completed form or filing instructions. A preview of a focused explanation with room for definitions, examples, and source references. This section will explain the field using the current official&hellip;
+                    Collect client information for USCIS fee waiver requests with this free, interactive I-912 intake form. Customize the questionnaire with your own instructions and share it directly with your clients. Use this template → Designed for immigration attorneys, paralegals and document preparers, this intake questionnaire follows&hellip;
                 ]]>
             </summary>
         <content type="html">
             <![CDATA[
-                <p class="msg msg--info"><strong>Layout preview.</strong> This entry uses fictional details to demonstrate the guide layout. It is not a completed form or filing instructions.</p><h2>About this guide</h2><p>A preview of a focused explanation with room for definitions, examples, and source references.</p><h2>The question in context</h2><p>This section will explain the field using the current official instructions.</p><h2>Worked example</h2><p>A reviewed fictional household example and annotated calculation will appear here.</p>
+                <p>Collect client information for USCIS fee waiver requests with this free, interactive I-912 intake form. Customize the questionnaire with your own instructions and share it directly with your clients.</p>
+<p><a href="https://fillvisa.com/form/i-912/basis-for-request?lang=en&amp;read=yes#share=jIgiVTPjqYHMkbCPQwsZvg,2gKGVUk_8qqrb-3jdOgSrQTVCGqaOr_swNy4rGRU1xM" class="template-cta"> Use this template → </a></p>
+<div class="post__iframe"><iframe width="100%" height="800" style="border: 0; border-radius: 12px;" src="https://fillvisa.com/form/i-912/basis-for-request?lang=en&amp;read=yes&amp;embed=1#share=jIgiVTPjqYHMkbCPQwsZvg,2gKGVUk_8qqrb-3jdOgSrQTVCGqaOr_swNy4rGRU1xM" title="I-912 walkthrough" loading="lazy" allowfullscreen="allowfullscreen"></iframe></div>
+<h2>About this template</h2>
+<p>Designed for immigration attorneys, paralegals and document preparers, this intake questionnaire follows the structure of USCIS Form I-912, Request for Fee Waiver.</p>
+<p>The questionnaire covers personal information, household income, means-tested benefits, financial hardship, household size and immigration applications for which a fee waiver is requested.</p>
+<p>Instead of sending blank PDFs or creating questionnaires from scratch, give your clients an interactive, multilingual form they can complete directly in their browser.</p>
+<h2>How to use this template</h2>
+<ol start="1">
+<li>
+<p>Open the template in Fillvisa.</p>
+</li>
+<li>
+<p>Add your own field notes, instructions and explanations.</p>
+</li>
+<li>
+<p>Generate a shareable link and send it to your client.</p>
+</li>
+<li>
+<p>Have your client return the completed questionnaire privately as a shareable link or PDF.</p>
+</li>
+</ol>
+<p><a href="https://fillvisa.com/form/i-912/basis-for-request?lang=en&amp;read=yes#share=jIgiVTPjqYHMkbCPQwsZvg,2gKGVUk_8qqrb-3jdOgSrQTVCGqaOr_swNy4rGRU1xM" class="template-cta"> Use this template → </a></p>
+<h2>Need a dedicated client portal?</h2>
+<p>With <a href="https://plus.fillvisa.com/">Fillvisa Plus</a>, invite clients to a login-based portal, collaborate on the same form, and reuse client information across multiple immigration applications — without exchanging new form links after every change.</p>
             ]]>
         </content>
     </entry>
     <entry>
-        <title>3 Common Form I-485 Mistakes</title>
+        <title>I-140 Client Intake Questionnaire</title>
         <author>
             <name>Junaid Khan</name>
         </author>
-        <link href="https://fillvisa.com/library/3-common-form-i-485-mistakes/"/>
-        <id>https://fillvisa.com/library/3-common-form-i-485-mistakes/</id>
-            <category term="Marriage-Based Green Card"/>
-            <category term="Form I-485"/>
-            <category term="Common Mistakes"/>
-            <category term="Adjustment of Status"/>
+        <link href="https://fillvisa.com/library/i-140-client-intake-questionnaire/"/>
+        <id>https://fillvisa.com/library/i-140-client-intake-questionnaire/</id>
+            <category term="English"/>
+            <category term="Client Intake Templates"/>
 
-        <updated>2026-12-14T11:11:41+05:30</updated>
+        <updated>2026-12-15T19:08:17+05:30</updated>
             <summary type="html">
                 <![CDATA[
-                    Layout preview. This entry uses fictional details to demonstrate the guide layout. It is not a completed form or filing instructions. A preview of a checklist-style article about reviewing form entries. Compare the spelling of the fictional name across the sample. Use a clearly described&hellip;
+                    Collect employer and beneficiary information for employment-based immigrant petitions with this free, interactive I-140 intake form. Customize the questionnaire with your own instructions and share it directly with your clients. Use this template → Designed for immigration attorneys, paralegals and document preparers, this intake questionnaire&hellip;
                 ]]>
             </summary>
         <content type="html">
             <![CDATA[
-                <p class="msg msg--info"><strong>Layout preview.</strong> This entry uses fictional details to demonstrate the guide layout. It is not a completed form or filing instructions.</p><h2>About this guide</h2><p>A preview of a checklist-style article about reviewing form entries.</p><h2>1. Inconsistent example names</h2><p>Compare the spelling of the fictional name across the sample.</p><h2>2. Unexplained example dates</h2><p>Use a clearly described timeline in the worked example.</p><h2>3. Missing scenario context</h2><p>Explain which circumstances the example illustrates.</p><p>These are demonstration headings, not a verified list of filing errors.</p>
+                <p>Collect employer and beneficiary information for employment-based immigrant petitions with this free, interactive I-140 intake form. Customize the questionnaire with your own instructions and share it directly with your clients.</p>
+<p><a href="https://fillvisa.com/form/i-140/info-filling?lang=en&amp;read=yes#share=bj2HmSrAj2hoUXtL_4dnwA,p5ZbHK9buiCxqSKoAJdirSYz_y5TWktITRuh1XFotbw" class="template-cta"> Use this template → </a></p>
+<div class="post__iframe"><iframe width="100%" height="800" style="border: 0; border-radius: 12px;" src="https://fillvisa.com/form/i-140/info-filling?lang=en&amp;read=yes&amp;embed=1#share=bj2HmSrAj2hoUXtL_4dnwA,p5ZbHK9buiCxqSKoAJdirSYz_y5TWktITRuh1XFotbw" title="I-140 walkthrough" loading="lazy" allowfullscreen="allowfullscreen"></iframe></div>
+<h2>About this template</h2>
+<p>Designed for immigration attorneys, paralegals and document preparers, this intake questionnaire follows the structure of USCIS Form I-140, Immigrant Petition for Alien Workers.</p>
+<p>The questionnaire covers petitioner information, beneficiary details, requested immigrant classification, proposed employment, employer financial information and immigration history.</p>
+<p>Instead of sending blank PDFs or creating questionnaires from scratch, give your clients an interactive, multilingual form they can complete directly in their browser.</p>
+<h2>How to use this template</h2>
+<ol start="1">
+<li>
+<p>Open the template in Fillvisa.</p>
+</li>
+<li>
+<p>Add your own field notes, instructions and explanations.</p>
+</li>
+<li>
+<p>Generate a shareable link and send it to your client.</p>
+</li>
+<li>
+<p>Have your client return the completed questionnaire privately as a shareable link or PDF.</p>
+</li>
+</ol>
+<p><a href="https://fillvisa.com/form/i-140/info-filling?lang=en&amp;read=yes#share=bj2HmSrAj2hoUXtL_4dnwA,p5ZbHK9buiCxqSKoAJdirSYz_y5TWktITRuh1XFotbw" class="template-cta"> Use this template → </a></p>
+<h2>Need a dedicated client portal?</h2>
+<p>With <a href="https://plus.fillvisa.com/">Fillvisa Plus</a>, invite clients to a login-based portal, collaborate on the same form, and reuse client information across multiple immigration applications — without exchanging new form links after every change.</p>
             ]]>
         </content>
     </entry>
     <entry>
-        <title>Sample Form I-130 for a Spouse</title>
+        <title>I-129 Client Intake Questionnaire</title>
         <author>
             <name>Junaid Khan</name>
         </author>
-        <link href="https://fillvisa.com/library/sample-form-i-130-for-a-spouse/"/>
-        <id>https://fillvisa.com/library/sample-form-i-130-for-a-spouse/</id>
-            <category term="Sample Forms"/>
-            <category term="Marriage-Based Green Card"/>
-            <category term="Form I-130"/>
-            <category term="Family Immigration"/>
+        <link href="https://fillvisa.com/library/i-129-client-intake-questionnaire/"/>
+        <id>https://fillvisa.com/library/i-129-client-intake-questionnaire/</id>
+            <category term="English"/>
+            <category term="Client Intake Templates"/>
 
-        <updated>2026-12-14T11:10:41+05:30</updated>
+        <updated>2026-12-15T19:03:37+05:30</updated>
             <summary type="html">
                 <![CDATA[
-                    Layout preview. This entry uses fictional details to demonstrate the guide layout. It is not a completed form or filing instructions. A fictional petitioner and spouse used to demonstrate a family immigration example. Casey Brooks is a fictional person created for this preview. The scenario&hellip;
+                    Collect employer and beneficiary information for nonimmigrant worker petitions with this free, interactive I-129 intake form. Customize the questionnaire with your own instructions and share it directly with your clients. Use this template → Designed for immigration attorneys, paralegals and document preparers, this intake questionnaire&hellip;
                 ]]>
             </summary>
         <content type="html">
             <![CDATA[
-                <p class="msg msg--info"><strong>Layout preview.</strong> This entry uses fictional details to demonstrate the guide layout. It is not a completed form or filing instructions.</p><h2>Applicant scenario</h2><p>A fictional petitioner and spouse used to demonstrate a family immigration example.</p><table><thead><tr><th>Example detail</th><th>Fictional value</th></tr></thead><tbody><tr><td>Name</td><td>Casey Brooks</td></tr><tr><td>Resource</td><td>Form I-130</td></tr><tr><td>Scenario</td><td>A fictional petitioner and spouse used to demonstrate a family immigration example.</td></tr></tbody></table><h2>Explore the example</h2><details><summary>1. Applicant profile</summary><p>Casey Brooks is a fictional person created for this preview. The scenario summary helps readers compare examples.</p></details><details><summary>2. Form sections</summary><p>The reviewed sample and field-by-field annotations will appear here.</p></details><details><summary>3. Review the example</summary><p>A complete resource will explain the example’s assumptions and link to the applicable official instructions.</p></details>
-            ]]>
-        </content>
-    </entry>
-    <entry>
-        <title>Sample Form I-130A for a Spouse Beneficiary</title>
-        <author>
-            <name>Junaid Khan</name>
-        </author>
-        <link href="https://fillvisa.com/library/sample-form-i-130a-for-a-spouse-beneficiary/"/>
-        <id>https://fillvisa.com/library/sample-form-i-130a-for-a-spouse-beneficiary/</id>
-            <category term="Sample Forms"/>
-            <category term="Marriage-Based Green Card"/>
-            <category term="Form I-130A"/>
-
-        <updated>2026-12-14T11:09:41+05:30</updated>
-            <summary type="html">
-                <![CDATA[
-                    Layout preview. This entry uses fictional details to demonstrate the guide layout. It is not a completed form or filing instructions. A fictional spouse beneficiary with an address and employment history. Riley Brooks is a fictional person created for this preview. The scenario summary helps&hellip;
-                ]]>
-            </summary>
-        <content type="html">
-            <![CDATA[
-                <p class="msg msg--info"><strong>Layout preview.</strong> This entry uses fictional details to demonstrate the guide layout. It is not a completed form or filing instructions.</p><h2>Applicant scenario</h2><p>A fictional spouse beneficiary with an address and employment history.</p><table><thead><tr><th>Example detail</th><th>Fictional value</th></tr></thead><tbody><tr><td>Name</td><td>Riley Brooks</td></tr><tr><td>Resource</td><td>Form I-130A</td></tr><tr><td>Scenario</td><td>A fictional spouse beneficiary with an address and employment history.</td></tr></tbody></table><h2>Explore the example</h2><details><summary>1. Applicant profile</summary><p>Riley Brooks is a fictional person created for this preview. The scenario summary helps readers compare examples.</p></details><details><summary>2. Form sections</summary><p>The reviewed sample and field-by-field annotations will appear here.</p></details><details><summary>3. Review the example</summary><p>A complete resource will explain the example’s assumptions and link to the applicable official instructions.</p></details>
+                <p>Collect employer and beneficiary information for nonimmigrant worker petitions with this free, interactive I-129 intake form. Customize the questionnaire with your own instructions and share it directly with your clients.</p>
+<p><a href="https://fillvisa.com/form/i-129/setup?lang=en&amp;read=yes#share=P1SeNSLFfvyrWIvaAXXgjQ,20Sp8bjvP9whLLDi3F0RhS-HWLNvR3DvlbGonTvOWho" class="template-cta"> Use this template → </a></p>
+<div class="post__iframe"><iframe width="100%" height="800" style="border: 0; border-radius: 12px;" src="https://fillvisa.com/form/i-129/setup?lang=en&amp;read=yes&amp;embed=1#share=P1SeNSLFfvyrWIvaAXXgjQ,20Sp8bjvP9whLLDi3F0RhS-HWLNvR3DvlbGonTvOWho" title="I-129 walkthrough" loading="lazy" allowfullscreen="allowfullscreen"></iframe></div>
+<h2>About this template</h2>
+<p>Designed for immigration attorneys, paralegals and document preparers, this intake questionnaire follows the structure of USCIS Form I-129, Petition for a Nonimmigrant Worker.</p>
+<p>The questionnaire covers employer information, beneficiary details, immigration history, proposed employment, requested visa classification and classification-specific supplemental information.</p>
+<p>Instead of sending blank PDFs or creating questionnaires from scratch, give your clients an interactive, multilingual form they can complete directly in their browser.</p>
+<h2>How to use this template</h2>
+<ol start="1">
+<li>
+<p>Open the template in Fillvisa.</p>
+</li>
+<li>
+<p>Add your own field notes, instructions and explanations.</p>
+</li>
+<li>
+<p>Generate a shareable link and send it to your client.</p>
+</li>
+<li>
+<p>Have your client return the completed questionnaire privately as a shareable link or PDF.</p>
+</li>
+</ol>
+<p><a href="https://fillvisa.com/form/i-129/setup?lang=en&amp;read=yes#share=P1SeNSLFfvyrWIvaAXXgjQ,20Sp8bjvP9whLLDi3F0RhS-HWLNvR3DvlbGonTvOWho" class="template-cta"> Use this template → </a></p>
+<h2>Need a dedicated client portal?</h2>
+<p>With <a href="https://plus.fillvisa.com/">Fillvisa Plus</a>, invite clients to a login-based portal, collaborate on the same form, and reuse client information across multiple immigration applications — without exchanging new form links after every change.</p>
             ]]>
         </content>
     </entry>
