@@ -3,7 +3,7 @@
     <title>Fillvisa Library</title>
     <link href="https://fillvisa.com/library/feed.xml" rel="self" />
     <link href="https://fillvisa.com/library" />
-    <updated>2026-12-16T15:24:04+05:30</updated>
+    <updated>2026-12-18T20:11:09+05:30</updated>
     <author>
         <name>Junaid Khan</name>
     </author>
@@ -16,6 +16,7 @@
         </author>
         <link href="https://fillvisa.com/library/i-485-client-intake-2/"/>
         <id>https://fillvisa.com/library/i-485-client-intake-2/</id>
+            <category term="Form I-485"/>
             <category term="Español"/>
             <category term="Client Intake Templates"/>
 
@@ -108,6 +109,7 @@
         </author>
         <link href="https://fillvisa.com/library/g-1650-ach-payment-authorization-form/"/>
         <id>https://fillvisa.com/library/g-1650-ach-payment-authorization-form/</id>
+            <category term="Form G-1650"/>
             <category term="English"/>
             <category term="Client Intake Templates"/>
 
@@ -152,6 +154,7 @@
         </author>
         <link href="https://fillvisa.com/library/g-1450-credit-card-payment-form/"/>
         <id>https://fillvisa.com/library/g-1450-credit-card-payment-form/</id>
+            <category term="Form G-1450"/>
             <category term="English"/>
             <category term="Client Intake Templates"/>
 
@@ -196,6 +199,7 @@
         </author>
         <link href="https://fillvisa.com/library/i-907-client-intake-questionnaire/"/>
         <id>https://fillvisa.com/library/i-907-client-intake-questionnaire/</id>
+            <category term="Form I-907"/>
             <category term="English"/>
             <category term="Client Intake Templates"/>
 
@@ -242,6 +246,7 @@
         </author>
         <link href="https://fillvisa.com/library/g-1145-client-intake-questionnaire/"/>
         <id>https://fillvisa.com/library/g-1145-client-intake-questionnaire/</id>
+            <category term="Form G-1145"/>
             <category term="English"/>
             <category term="Client Intake Templates"/>
 
