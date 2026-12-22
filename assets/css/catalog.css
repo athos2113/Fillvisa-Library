@@ -6,6 +6,9 @@
 .fv-catalog__intro > p, .fv-catalog__description { max-width: 760px; margin: 20px 0 0; color: var(--gray, #6b7280); font-size: 16px; line-height: 1.65; }
 .fv-catalog__intro--home { text-align: center; }
 .fv-catalog__intro--home > p { margin-inline: auto; }
+.fv-catalog__intro--home .fv-catalog__text { max-width: 760px; margin: 20px auto 0; color: var(--gray, #6b7280); font-size: 16px; line-height: 1.65; text-align: left; }
+.fv-catalog__intro--home .fv-catalog__text > :first-child { margin-top: 0; }
+.fv-catalog__intro--home .fv-catalog__text > :last-child { margin-bottom: 0; }
 .fv-catalog__ctas { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 28px; }
 .fv-catalog__cta { display: inline-block; border: 1px solid #8b3dff; border-radius: 8px; padding: 12px 24px; background: #8b3dff; color: #fff; font-weight: 600; text-decoration: none; }
 .fv-catalog__cta:hover { background: #7634d9; border-color: #6f31cc; color: #fff; }
