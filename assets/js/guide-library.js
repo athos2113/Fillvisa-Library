@@ -16,7 +16,7 @@
     .map(option => [option.value, option.textContent, option.dataset.guideLayout]);
   const groups = [];
   if (library.hasAttribute('data-guide-grouped')) {
-    for (const [slug,label,layout] of [...formats,['other','Other guides','cards']]) {
+    for (const [slug,label,layout] of [...formats,['other','Other templates','cards']]) {
       const members = cards.filter(card => {
         const primaryFormat = formats.find(([key]) => card.dataset.tags.split(' ').includes(key));
         return (primaryFormat ? primaryFormat[0] : 'other') === slug;
@@ -45,7 +45,7 @@
       if (!card.hidden) count++;
     });
     groups.forEach(section => section.hidden = ![...section.querySelectorAll('[data-guide-card]')].some(card => !card.hidden));
-    status.textContent = `${count} ${count === 1 ? 'guide' : 'guides'}${search.value || format.value || form.value || language.value ? ' found' : ''}`;
+    status.textContent = `${count} ${count === 1 ? 'template' : 'templates'}${search.value || format.value || form.value || language.value ? ' found' : ''}`;
     empty.hidden = count > 0 || cards.length === 0;
   };
   search.addEventListener('input',update); format.addEventListener('change',update); form.addEventListener('change',update); language.addEventListener('change',update); update();
