@@ -3,12 +3,268 @@
     <title>Fillvisa Library</title>
     <link href="https://fillvisa.com/library/feed.xml" rel="self" />
     <link href="https://fillvisa.com/library" />
-    <updated>2026-12-24T09:38:30+05:30</updated>
+    <updated>2026-12-24T18:57:37+05:30</updated>
     <author>
         <name>Junaid Khan</name>
     </author>
     <id>https://fillvisa.com/library</id>
 
+    <entry>
+        <title>Cómo llenar el formulario N-400: guía paso a paso</title>
+        <author>
+            <name>Junaid Khan</name>
+        </author>
+        <link href="https://fillvisa.com/library/como-llenar-formulario-n-400/"/>
+        <id>https://fillvisa.com/library/como-llenar-formulario-n-400/</id>
+            <category term="Step-by-Step Guides"/>
+            <category term="Form N-400"/>
+            <category term="Español"/>
+
+        <updated>2026-12-24T18:51:21+05:30</updated>
+            <summary type="html">
+                <![CDATA[
+                    El formulario N-400, Solicitud de Naturalización, es el formulario que utilizan los residentes permanentes legales elegibles para solicitar la ciudadanía estadounidense. Completarlo implica recopilar información sobre tu historial de residencia, empleo, viajes fuera de Estados Unidos, situación familiar y antecedentes personales. Algunas preguntas pueden resultar&hellip;
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                <p>El formulario N-400, Solicitud de Naturalización, es el formulario que utilizan los residentes permanentes legales elegibles para solicitar la ciudadanía estadounidense.</p>
+<p>Completarlo implica recopilar información sobre tu historial de residencia, empleo, viajes fuera de Estados Unidos, situación familiar y antecedentes personales. Algunas preguntas pueden resultar confusas, especialmente si has cambiado de domicilio, trabajado para varios empleadores o viajado al extranjero en varias ocasiones.</p>
+<p>En esta guía interactiva de Fillvisa, te mostramos cómo completar el formulario N-400 sección por sección, utilizando un ejemplo práctico con respuestas, anotaciones y explicaciones en español.</p>
+<p><a href="https://fillvisa.com/form/n-400/eligibility-info?lang=es&amp;read=yes#share=ZP7ZZT-QSc2Hg2zQcT2Y_w,_FgculgJ3sM-wzMBqeadM8LUVVbrHofIH3eoqqkcWcs" class="template-cta"> Abre esta guía → </a></p>
+<div class="post__iframe"><iframe width="100%" height="800" style="border: 0; border-radius: 12px;" src="https://fillvisa.com/form/n-400/eligibility-info?lang=es&amp;read=yes&amp;embed=1#share=ZP7ZZT-QSc2Hg2zQcT2Y_w,_FgculgJ3sM-wzMBqeadM8LUVVbrHofIH3eoqqkcWcs" title="N-400 walkthrough" loading="lazy" allowfullscreen="allowfullscreen"></iframe></div>
+<h3>Conoce a nuestra solicitante de ejemplo</h3>
+<p>Para esta guía utilizamos el caso ficticio de Amara Sofia Reyes, una residente permanente legal de origen mexicano que solicita la naturalización bajo la regla general de cinco años.</p>
+<ul>
+<li>Vive en Houston, Texas, con su esposo y su hija.</li>
+<li>Ha cambiado de domicilio y de empleo desde que obtuvo su residencia permanente.</li>
+<li>Ha tenido un período de desempleo.</li>
+<li>Ha realizado dos viajes cortos a México.</li>
+<li>Solicita una tarifa de presentación reducida.</li>
+</ul>
+<p>A lo largo del formulario, encontrarás explicaciones sobre cómo registrar cada una de estas circunstancias.</p>
+<p>Antes de comenzar</p>
+<p>Te recomendamos tener a mano:</p>
+<ul>
+<li>Tu tarjeta de residente permanente (Green Card).</li>
+<li>Tu pasaporte y documentos de identificación.</li>
+<li>Tu historial de domicilios, con fechas de inicio y finalización.</li>
+<li>Tu historial laboral y educativo.</li>
+<li>Registros de viajes fuera de Estados Unidos.</li>
+<li>Información y documentos relacionados con tu estado civil e hijos.</li>
+<li>Documentación fiscal y otros documentos relacionados con tu elegibilidad.</li>
+</ul>
+<p>Los documentos necesarios pueden variar según tu situación. Consulta las <a href="https://www.uscis.gov/es/n-400?utm_source=chatgpt.com">instrucciones oficiales del formulario N-400 de USCIS</a>.</p>
+<h2>Cómo completar el formulario N-400 paso a paso</h2>
+<h3>1. Selecciona la base de tu elegibilidad</h3>
+<p>Identifica bajo qué disposición solicitas la ciudadanía estadounidense.</p>
+<p>En nuestro ejemplo, Amara solicita la naturalización bajo la regla general de cinco años. Entre otros requisitos, esta vía generalmente exige:</p>
+<ul>
+<li>Tener al menos 18 años de edad.</li>
+<li>Cumplir con el requisito de residencia continua de cinco años como residente permanente legal.</li>
+<li>Haber estado físicamente presente en Estados Unidos durante al menos 30 meses de ese período.</li>
+<li>Haber residido durante al menos tres meses en el estado o distrito de USCIS correspondiente.</li>
+</ul>
+<p>Existen otras vías de naturalización para determinados cónyuges de ciudadanos estadounidenses y miembros de las Fuerzas Armadas.</p>
+<p>Consulta los <a href="https://www.uscis.gov/es/ciudadania/aprenda-sobre-ciudadania/ciudadania-y-naturalizacion/soy-un-residente-permanente-legal-de-por-lo-menos-5-anos?utm_source=chatgpt.com">requisitos de elegibilidad de USCIS</a>.</p>
+<h3>2. Completa tu información personal</h3>
+<p>Ingresa tu nombre legal, fecha de nacimiento, número de registro de extranjero (A-Number), país de nacimiento, ciudadanía y demás datos solicitados.</p>
+<p>Presta especial atención a la fecha en que obtuviste la residencia permanente. En tu Green Card, esta fecha aparece como «Resident Since» y no debe confundirse con la fecha de vencimiento de la tarjeta.</p>
+<p>Declara también los nombres anteriores y otras ciudadanías cuando corresponda.</p>
+<h3>3. Completa tu información biográfica</h3>
+<p>Esta sección solicita datos como tu origen étnico, raza, estatura, peso, color de ojos y color de cabello.</p>
+<p>Ten en cuenta que el formulario utiliza pies y pulgadas para la estatura y libras para el peso. Las preguntas sobre raza y origen étnico se responden por separado.</p>
+<h3>4. Registra tu historial de domicilios</h3>
+<p>Incluye tu domicilio físico actual y los anteriores durante el período que solicita el formulario.</p>
+<p>En nuestra guía, Amara se mudó a su domicilio actual el 1 de junio de 2023. Su domicilio anterior termina el 31 de mayo de 2023.</p>
+<p>Este ejemplo muestra cómo organizar las fechas sin dejar períodos sin explicar. Recuerda que tu dirección postal puede ser diferente del lugar donde realmente vives.</p>
+<h3>5. Proporciona información sobre tu estado civil</h3>
+<p>Indica tu estado civil actual y proporciona los datos sobre tu cónyuge y matrimonios anteriores según corresponda.</p>
+<p>Amara está casada, pero solicita la naturalización bajo la regla general de cinco años, no bajo la disposición especial para cónyuges de ciudadanos estadounidenses.</p>
+<p>La información que debes proporcionar puede variar según la base de tu solicitud.</p>
+<h3>6. Proporciona información sobre tus hijos</h3>
+<p>Completa los datos de tus hijos que solicita el formulario, como sus nombres, fechas de nacimiento, relación familiar y circunstancias de convivencia o manutención.</p>
+<p>No omitas a un hijo únicamente porque vive en otro domicilio. Sigue las instrucciones sobre qué hijos debes declarar.</p>
+<h3>7. Completa tu historial laboral y educativo</h3>
+<p>Registra tus empleos y estudios durante el período requerido. Incluye los períodos de desempleo, trabajo por cuenta propia o jubilación, cuando correspondan.</p>
+<p>En nuestro ejemplo, Amara trabajó para dos empresas y estuvo desempleada durante enero y febrero de 2024.</p>
+<p>La guía interactiva muestra cómo registrar esos períodos sin dejar vacíos en su historial.</p>
+<h3>8. Registra tus viajes fuera de Estados Unidos</h3>
+<p>Indica las fechas reales de salida y regreso, así como los países visitados, durante el período solicitado.</p>
+<p>Por ejemplo, Amara salió de Estados Unidos el 10 de julio de 2024 y regresó el 20 de julio de 2024. Para calcular la presencia física, USCIS considera tanto el día de salida como el de regreso como días de presencia en Estados Unidos. Por lo tanto, este viaje representa nueve días completos fuera del país.</p>
+<p>La presencia física y la residencia continua son requisitos diferentes. Las ausencias prolongadas pueden afectar la elegibilidad.</p>
+<p>Consulta los <a href="https://www.uscis.gov/es/ciudadania/requisitos-de-residencia-continua-y-presencia-fisica-para-obtener-la-ciudadania?utm_source=chatgpt.com">requisitos de residencia continua y presencia física de USCIS</a>.</p>
+<h3>9. Responde las preguntas sobre antecedentes y elegibilidad</h3>
+<p>Esta sección incluye preguntas relacionadas con antecedentes penales, impuestos, historial migratorio, votación, obligaciones legales y el Juramento de Lealtad.</p>
+<p>Lee cada pregunta detenidamente. Algunas se refieren a hechos ocurridos en cualquier momento de tu vida, no solamente durante los últimos cinco años.</p>
+<p>Responde según tus circunstancias reales, incluso si son diferentes de las de nuestra solicitante de ejemplo. Si tienes dudas sobre cómo un antecedente puede afectar tu elegibilidad, consulta a un abogado de inmigración o representante acreditado.</p>
+<h3>10. Determina si puedes solicitar una tarifa reducida</h3>
+<p>Algunos solicitantes pueden ser elegibles para una tarifa de presentación reducida según los ingresos y el tamaño de su hogar.</p>
+<p>En nuestro ejemplo:</p>
+<ul>
+<li>Ingresos anuales de Amara: $45,000.</li>
+<li>Ingresos anuales de su esposo: $30,000.</li>
+<li>Ingresos anuales totales del hogar: $75,000.</li>
+<li>Tamaño del hogar: 3 personas.</li>
+</ul>
+<p>Para determinar si calificas, consulta las <a href="https://www.uscis.gov/es/formularios/tarifas-de-presentacion-de-formularios/guias-de-pobreza?utm_source=chatgpt.com">Guías Federales de Pobreza de USCIS</a> y los <a href="https://www.uscis.gov/es/formularios/tarifas-de-presentacion-de-formularios/informacion-adicional-sobre-como-presentar-una-peticion-de-reduccion-de-tarifas?utm_source=chatgpt.com">requisitos de documentación para solicitar una tarifa reducida</a>.</p>
+<p>Si solicitas una tarifa reducida, debes presentar el formulario N-400 en papel.</p>
+<h3>11. Completa la información de contacto y las declaraciones</h3>
+<p>Revisa tus datos de contacto, las declaraciones del solicitante y las secciones correspondientes al intérprete y al preparador del formulario.</p>
+<p>Amara completó personalmente su solicitud en inglés, por lo que las secciones del intérprete y del preparador no le corresponden.</p>
+<p>Si otra persona te ayudó como intérprete o preparador, proporciona la información solicitada y obtén las firmas correspondientes. Firma tu solicitud según las instrucciones de USCIS.</p>
+<p>Lista de verificación antes de presentar el formulario N-400</p>
+<ul>
+<li>Verifica que tus datos personales coincidan con tus documentos oficiales.</li>
+<li>Confirma que seleccionaste la base de elegibilidad correcta.</li>
+<li>Revisa que no falten períodos en tu historial de domicilios, empleo o estudios.</li>
+<li>Comprueba las fechas de tus viajes internacionales.</li>
+<li>Revisa todas las respuestas relacionadas con tus antecedentes.</li>
+<li>Reúne los documentos de respaldo y las explicaciones adicionales necesarias.</li>
+<li>Verifica la tarifa, el método de presentación y las firmas requeridas.</li>
+</ul>
+<p>Explora un formulario N-400 completado</p>
+<p>Utiliza nuestra guía interactiva gratuita para recorrer el formulario a tu propio ritmo. Encontrarás ejemplos de respuestas, notas explicativas y anotaciones que te ayudarán a comprender qué información se solicita y por qué.</p>
+<p><a href="https://fillvisa.com/form/n-400/eligibility-info?lang=es&amp;read=yes#share=ZP7ZZT-QSc2Hg2zQcT2Y_w,_FgculgJ3sM-wzMBqeadM8LUVVbrHofIH3eoqqkcWcs" class="template-cta"> Abre esta guía → </a></p>
+<p> </p>
+<article>
+<div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<p class="msg--highlight msg"><em>Esta guía utiliza datos ficticios con fines educativos. Las explicaciones están en español; sigue las instrucciones de USCIS sobre el idioma de presentación de tu solicitud. El contenido no constituye asesoramiento legal ni garantiza la aprobación de una solicitud de naturalización.</em></p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</article>
+<article></article>
+            ]]>
+        </content>
+    </entry>
+    <entry>
+        <title>How to Fill Form N-400: A Step-by-Step Guide</title>
+        <author>
+            <name>Junaid Khan</name>
+        </author>
+        <link href="https://fillvisa.com/library/how-to-fill-form-n-400/"/>
+        <id>https://fillvisa.com/library/how-to-fill-form-n-400/</id>
+            <category term="Step-by-Step Guides"/>
+            <category term="Form N-400"/>
+            <category term="English"/>
+
+        <updated>2026-12-24T18:08:36+05:30</updated>
+            <summary type="html">
+                <![CDATA[
+                    Form N-400, Application for Naturalization, is used by eligible lawful permanent residents who wish to become U.S. citizens. Completing the application involves more than entering personal information. You will need to reconstruct your residence, employment and travel history, answer eligibility questions, and provide information about&hellip;
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                <p>Form N-400, Application for Naturalization, is used by eligible lawful permanent residents who wish to become U.S. citizens.</p>
+<p>Completing the application involves more than entering personal information. You will need to reconstruct your residence, employment and travel history, answer eligibility questions, and provide information about your family and other aspects of your background.</p>
+<p>This interactive guide walks you through the process using a completed sample application, with explanations of what to enter, why each answer is selected, and which details deserve extra attention.</p>
+<p><a href="https://fillvisa.com/form/n-400/eligibility-info?lang=en&amp;read=yes#share=aB6Q2cnDAWUoXodmbMPNyA,25fI4OeJh0BQHn-jLv0j_JN20jDrDboK57e2zAd8qpY" class="template-cta"> Open this guide → </a></p>
+<div class="post__iframe"><iframe width="100%" height="800" style="border: 0; border-radius: 12px;" src="https://fillvisa.com/form/n-400/eligibility-info?lang=en&amp;read=yes&amp;embed=1#share=8NsdC9i5IS6vwPKFbhSj7g,3rDLIsdnRKN_AaL95kAkJjaovrg9Yxu8At7N3mAV6pU" title="N-400 walkthrough" loading="lazy" allowfullscreen="allowfullscreen"></iframe></div>
+<h3>Meet our sample applicant</h3>
+<p>Throughout this guide, we follow Amara Sofia Reyes, a fictional applicant preparing her naturalization application.</p>
+<ul>
+<li>She is a lawful permanent resident applying under the five-year general provision.</li>
+<li>She lives in Houston, Texas, with her spouse and daughter.</li>
+<li>She has changed addresses and employers during the past five years, including a period of unemployment.</li>
+<li>She has taken two short trips outside the United States.</li>
+<li>She is requesting a reduced filing fee based on her household income.</li>
+</ul>
+<p>Her circumstances illustrate many of the everyday situations applicants encounter when completing Form N-400.</p>
+<p>Before you begin</p>
+<p>Having the following records nearby can make the application easier to complete:</p>
+<ul>
+<li>Your green card, passports and other identification documents.</li>
+<li>Records of your current and previous addresses.</li>
+<li>Employment and education history.</li>
+<li>Passport stamps, itineraries and international travel records.</li>
+<li>Marriage, divorce and children's records, where applicable.</li>
+<li>Tax records and any documents relevant to your eligibility questions.</li>
+</ul>
+<p>The evidence you need to submit depends on your circumstances. Check the <a href="https://www.uscis.gov/n-400?utm_source=chatgpt.com">official N-400 instructions</a> before filing.</p>
+<h2>Step-by-step instructions</h2>
+<h3>Step 1: Select your basis for naturalization</h3>
+<p>Choose the eligibility category that applies to you.</p>
+<p>Amara selects the general five-year provision because she has been a permanent resident for more than five years. Applicants using this route generally need five years of continuous residence, at least 30 months of physical presence in the United States, and three months of residence in the applicable state or USCIS district, among other requirements.</p>
+<p>Other eligibility provisions may apply to certain spouses of U.S. citizens and military service members.</p>
+<p><a href="https://www.uscis.gov/citizenship/learn-about-citizenship/citizenship-and-naturalization/i-am-a-lawful-permanent-resident-of-5-years?utm_source=chatgpt.com">Check the USCIS five-year eligibility requirements</a>.</p>
+<h3>Step 2: Enter your personal information</h3>
+<p>Enter your current legal name, date of birth, A-Number, citizenship details and other requested identity information.</p>
+<p>Pay particular attention to the <strong>Resident Since</strong> date on your green card. This is different from your card's expiration date.</p>
+<p>If you have used other names, held additional citizenships or have other identity information requested by the form, report those details accurately.</p>
+<h3>Step 3: Provide your biographic information</h3>
+<p>Enter your ethnicity, race, height, weight, eye color and hair color as requested.</p>
+<p>Remember that ethnicity and race are separate questions. Use feet and inches for height and pounds for weight.</p>
+<h3>Step 4: Complete your residence history</h3>
+<p>Start with your current physical address and work backward through the required period.</p>
+<p>In Amara's example, she entered her current apartment beginning June 1, 2023, and her previous residence ending May 31, 2023. This creates a continuous history without unexplained gaps.</p>
+<p>Your mailing address may be different from your physical address. Report each correctly.</p>
+<h3>Step 5: Provide your marital and family information</h3>
+<p>Report your current marital status, any previous marriages, and the family information requested by the application.</p>
+<p>Amara has been married once. She applies under the five-year provision rather than the spouse-based provision, demonstrating how different eligibility categories can affect which questions apply.</p>
+<h3>Step 6: Enter information about your children</h3>
+<p>Provide the requested details about your children, including their names, dates of birth, relationship, living arrangements and support.</p>
+<p>A child living outside your household does not necessarily mean they should be excluded.</p>
+<h3>Step 7: Complete your employment and education history</h3>
+<p>List the work, school and other activities requested for your applicable reporting period. Include periods of unemployment, self-employment or retirement as appropriate.</p>
+<p>Amara's timeline includes two jobs separated by two months of unemployment. Rather than leaving those months unexplained, she records the unemployment period.</p>
+<h3>Step 8: Report your trips outside the United States</h3>
+<p>Use your actual departure and return dates, along with the countries visited.</p>
+<p>Amara left the United States on July 10 and returned on July 20. For physical-presence calculations, both departure and return days count as days in the United States, leaving nine full days abroad.</p>
+<p>Longer absences may also affect continuous residence, which is a separate eligibility requirement.</p>
+<p><a href="https://www.uscis.gov/policy-manual/volume-12-part-d-chapter-4?utm_source=chatgpt.com">Read USCIS guidance on physical presence</a>.</p>
+<h3>Step 9: Answer the eligibility and background questions</h3>
+<p>Read every question carefully, including those concerning taxes, voting, criminal or immigration history, and the Oath of Allegiance.</p>
+<p>Pay attention to questions containing the word <strong>EVER</strong>. They may ask about events beyond the five-year period.</p>
+<p>Do not copy the answers from a sample application. If you are unsure about how a past event affects your eligibility, consult a qualified immigration attorney or accredited representative.</p>
+<h3>Step 10: Determine whether you qualify for a reduced fee</h3>
+<p>If requesting a reduced filing fee, calculate your household income and household size using the USCIS instructions.</p>
+<p>In our worked example:</p>
+<ul>
+<li>Amara's annual income: $45,000</li>
+<li>Her spouse's annual income: $30,000</li>
+<li>Total household income: $75,000</li>
+<li>Household size: 3</li>
+<li>Household members earning income: 2</li>
+</ul>
+<p>This illustrates the difference between household size and the number of income earners.</p>
+<p>Compare your own income with the <a href="https://www.uscis.gov/forms/poverty-guidelines?utm_source=chatgpt.com">current USCIS poverty guidelines</a>. Reduced-fee requests require supporting evidence and paper filing.</p>
+<h3>Step 11: Complete the applicant, interpreter and preparer sections</h3>
+<p>Provide your contact information and review the applicant certification carefully.</p>
+<p>Amara completed the form herself in English, without assistance from an interpreter or preparer. Therefore, their information is intentionally left blank.</p>
+<p>If someone interpreted or prepared your application, follow the relevant instructions and obtain their required signatures.</p>
+<h3>Final checklist before submitting Form N-400</h3>
+<ul>
+<li>Verify your personal and immigration information against official documents.</li>
+<li>Review address, employment and travel histories for missing entries.</li>
+<li>Check every eligibility answer and include required explanations.</li>
+<li>Gather the supporting documents applicable to your case.</li>
+<li>Confirm the filing fee, submission method and signature requirements.</li>
+<li>Review the entire application before signing.</li>
+</ul>
+<p><a href="https://fillvisa.com/form/n-400/eligibility-info?lang=en&amp;read=yes#share=aB6Q2cnDAWUoXodmbMPNyA,25fI4OeJh0BQHn-jLv0j_JN20jDrDboK57e2zAd8qpY" class="template-cta"> Open this guide → </a></p>
+<p> </p>
+<p class="msg msg--highlight"><em>This guide uses fictional applicant information for educational purposes. It is not legal advice. Always refer to the <a href="https://www.uscis.gov/n-400?utm_source=chatgpt.com">official USCIS form and instructions</a> when preparing your own application.</em></p>
+            ]]>
+        </content>
+    </entry>
     <entry>
         <title>Solicitud de exención de tarifas de USCIS (I-912)</title>
         <author>
@@ -123,36 +379,6 @@
         <id>https://fillvisa.com/library/employment-based-green-card-application/</id>
             <category term="English"/>
             <category term="Employment-Based Green Card"/>
-            <category term="Applications"/>
-
-        <updated>2026-12-24T09:38:30+05:30</updated>
-            <summary></summary>
-        <content></content>
-    </entry>
-    <entry>
-        <title>Solicitud de ciudadanía estadounidense (N-400)</title>
-        <author>
-            <name>Junaid Khan</name>
-        </author>
-        <link href="https://fillvisa.com/library/solicitud-de-ciudadania-estadounidense-n-400/"/>
-        <id>https://fillvisa.com/library/solicitud-de-ciudadania-estadounidense-n-400/</id>
-            <category term="Form N-400"/>
-            <category term="Español"/>
-            <category term="Applications"/>
-
-        <updated>2026-12-24T09:38:30+05:30</updated>
-            <summary></summary>
-        <content></content>
-    </entry>
-    <entry>
-        <title>U.S. Citizenship Application (Form N-400)</title>
-        <author>
-            <name>Junaid Khan</name>
-        </author>
-        <link href="https://fillvisa.com/library/us-citizenship-application-form-n-400/"/>
-        <id>https://fillvisa.com/library/us-citizenship-application-form-n-400/</id>
-            <category term="Form N-400"/>
-            <category term="English"/>
             <category term="Applications"/>
 
         <updated>2026-12-24T09:38:30+05:30</updated>
