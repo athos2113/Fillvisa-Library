@@ -33,9 +33,33 @@
   const search = library.querySelector('#guide-search'), format = library.querySelector('#guide-format');
   const form = library.querySelector('#guide-form');
   const language = library.querySelector('#guide-language');
+  const sidebarLanguage = library.querySelector('[data-sidebar-language]');
+  const languages = [...language.options].map(option => option.value);
+  const archive = languages.includes(library.dataset.tagSlug) && library.dataset.tagSlug;
+  const initial = archive || library.dataset.defaultLanguage ||
+    (new URLSearchParams(window.location.search).get('language') === 'all' ? '' : 'english');
+  if (languages.includes(initial)) language.value = initial;
+
+  // Language archives only contain one language. Leave the archive to change it.
+  const selectLanguage = value => {
+    if (archive && sidebarLanguage && value !== archive) {
+      const destination = [...sidebarLanguage.options].find(option => (option.dataset.slug || '') === value);
+      if (destination) window.location.href = destination.value;
+      return;
+    }
+    language.value = value;
+    update();
+  };
+  if (sidebarLanguage) sidebarLanguage.addEventListener('change', () => {
+    selectLanguage(sidebarLanguage.selectedOptions[0].dataset.slug || '');
+  });
   const status = library.querySelector('#guide-status'), empty = library.querySelector('[data-guide-empty]');
   const normalize = value => value.toLowerCase().replace(/[^a-z0-9]+/g,'');
   const update = () => {
+    if (sidebarLanguage) {
+      sidebarLanguage.selectedIndex = [...sidebarLanguage.options].findIndex(option =>
+        (option.dataset.slug || '') === language.value);
+    }
     const terms = search.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
     let count = 0;
     cards.forEach(card => {
@@ -48,5 +72,5 @@
     status.textContent = `${count} ${count === 1 ? 'template' : 'templates'}${search.value || format.value || form.value || language.value ? ' found' : ''}`;
     empty.hidden = count > 0 || cards.length === 0;
   };
-  search.addEventListener('input',update); format.addEventListener('change',update); form.addEventListener('change',update); language.addEventListener('change',update); update();
+  search.addEventListener('input',update); format.addEventListener('change',update); form.addEventListener('change',update); language.addEventListener('change', () => selectLanguage(language.value)); update();
 })();
