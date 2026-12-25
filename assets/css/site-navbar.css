@@ -80,3 +80,37 @@ html.fv-site-menu-open { overflow: hidden; }
   .fv-discover-wide .fv-discover-groups { display:block; }
   .fv-discover a { padding-block:12px; }
 }
+
+/* Site-wide library search */
+.fv-site-nav .fv-find-open {
+  display: flex; align-items: center; gap: 10px; margin: 0 0 0 auto; padding: 9px 12px;
+  border: 1px solid #e4deef; border-radius: 10px; background: #faf9fe; box-shadow: none;
+  color: #52566a; font: 500 15px/20px "Public Sans", sans-serif; cursor: pointer;
+}
+.fv-find-open svg { color: #883cef; }
+.fv-find-open kbd { margin-left: 30px; padding: 0 5px; font-family: inherit; font-size: 12px; line-height: 18px; background: white; color: #667085; border: 1px solid #e4deef; border-radius: 5px; }
+.fv-site-nav .fv-find-open[hidden] { display: none; }
+.fv-site-nav .fv-find-open:hover { border-color: #8b3dff; }
+@media (max-width: 1199px) {
+  .fv-find-open :is(span,kbd) { display: none; }
+  .fv-site-nav .fv-find-open { padding: 10px; background: transparent; border-color: transparent; }
+}
+html:has(#fv-find[open]) { overflow: hidden; }
+#fv-find {
+  position: fixed; inset: 0; margin: 12vh auto auto; padding: 0; width: min(560px, 92vw);
+  max-height: 76dvh; background: white; color: #202436; border: none; border-radius: 14px;
+  box-shadow: 0 20px 75px #11182735; font: 400 16px/1.45 "Public Sans", sans-serif;
+}
+#fv-find:not([open]) { display: none; }
+#fv-find::backdrop { background: rgba(24,18,47,.48); backdrop-filter: blur(5px); }
+.fv-find-bar { display: flex; align-items: center; padding: 10px 18px 10px 8px; gap: 4px; }
+#fv-find button, #fv-find input { margin: 0; padding: 0; color: inherit; background: none; border: none; box-shadow: none; font: inherit; }
+#fv-find button { font-size: 26px; width: 44px; height: 44px; cursor: pointer; }
+#fv-find input { min-width: 0; flex: 1; height: 44px; outline: none; font-size: 18px; caret-color: #7634d9; }
+.fv-find-results { max-height: calc(76dvh - 66px); overflow: auto; overscroll-behavior: contain; }
+.fv-find-results:not(:empty) { border-top: 1px solid #eceaf2; padding: 16px 24px; color: #64687b; }
+#fv-find h2 { margin: 0 0 8px; color: #707487; font: 600 12px/1.5 "Public Sans", sans-serif; letter-spacing: .08em; text-transform: uppercase; }
+#fv-find a + h2 { margin-top: 12px; padding-top: 16px; border-top: 1px solid #eceaf2; }
+#fv-find a { display: block; margin: 0 -12px; padding: 10px 12px; border-radius: 8px; color: #202436; font-weight: 600; text-decoration: none; }
+#fv-find a:is(:hover,:focus) { background: #f5efff; color: #652cbf; }
+#fv-find small { display: block; color: #686d80; font-size: 14px; font-weight: 400; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
